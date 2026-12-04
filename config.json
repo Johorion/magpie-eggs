@@ -1,0 +1,48 @@
+{
+  "title": "magpie eggs",
+  "heading": "magpie 插件目录",
+  "magpieVersion": "0.1.4812",
+  "magpieStableVersion": "0.1.4572",
+  "sources": [
+    {
+      "provider": "github",
+      "owner": "Johorion"
+    }
+  ],
+  "include": [],
+  "paused": [
+    "magpie-marvis",
+    "magpie-accio-auth",
+    "magpie-magicrew-auth"
+  ],
+  "requirements": {
+    "magpie-codearts": {
+      "card": false,
+      "realname": false,
+      "phone": false
+    },
+    "magpie-dumate-max": {
+      "card": false,
+      "realname": false,
+      "phone": true
+    }
+  },
+  "descriptions": {
+    "magpie-dumate-max": "百度搭子（DuMate）在 magpie 里的接入层：从桌面客户端取出 cookie 就能用，聊天走 dumate-svc.baidu.com 网关，推理档位按模型逐条映射，模型目录实时拉取，积分额度与每日签到一并接管。官网 https://www.dumate.cn/?track=1064598n 。注意：积分消耗较快；部分百度网盘 SVIP 会员有概率获得 1 个月 Pro 会员；用多了有概率限流 429；多账号在同一 IP 会出现「当前环境危险不可登录」的提示，而且账号所送的积分会变少。",
+    "magpie-yuankongai": "把元空AI 的两条产品线接进 magpie。酷表 ChatExcel（provider chatexcel）：浏览器登录或从本机导入，模型 deepseek-v4.1-flash，上下文 1,048,566、输出 65,536、支持推理，每天签到 1500 积分，积分不足返回 402 quota_exceeded。E2Sci（provider e2sci）：只支持浏览器登录，模型 e2sci-default，支持图片输入，每天签到 100,000 积分，走 E2SCI 会话 / turn 接口而不是 OpenAI 兼容网关。"
+  },
+  "exclude": [
+    "doubao-work-gateway",
+    "magpie",
+    "magpie-eggs",
+    "magpie-hub",
+    "magpie-plugin-scaffold",
+    "magpie-registry",
+    "magpie-ima-local-auth",
+    "magpie-kbot"
+  ],
+  "liveOnLoad": false,
+  "gateSeconds": 10,
+  "repoUrl": "https://github.com/Johorion/magpie-eggs",
+  "githubOAuthProxy": ""
+}
