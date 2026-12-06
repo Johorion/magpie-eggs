@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:51:20.949Z",
+  "generatedAt": "2026-12-06T16:30:18.375Z",
   "authors": [
     {
       "provider": "github",
@@ -12,18 +12,18 @@
     {
       "provider": "github",
       "owner": "Johorion",
-      "repo": "magpie-quark-kbot",
+      "repo": "magpie-marvis",
       "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-quark-kbot",
-      "displayName": "夸克 Kbot",
-      "description": "Magpie provider plugin for 夸克 Kbot — 纯 HTTP 聊天/模型/额度（HMAC 签名），登录凭据可由夸克内核自动采集",
-      "summary": "纯 HTTP 接入夸克 Kbot：Qwen3.8 / DeepSeek-V4 / GLM-5.3 / Kimi / MiniMax，含额度与 Kbot Agent 之外的全部聊天能力；登录凭据可由夸克内核自动采集。",
-      "version": "0.2.0",
-      "npmName": "@johorion/magpie-quark-kbot",
+      "repoUrl": "https://github.com/Johorion/magpie-marvis",
+      "displayName": "腾讯 Marvis TENCENT",
+      "description": "腾讯 Marvis（应用宝 AI 助手）背后的模型，走它的网关接进 magpie / OpenCode：DeepSeek V4.1 Flash / V4 Pro / V4 Flash、Hy3、Claude Sonnet 与 Opus 4.6、GPT-5.4、HY-Vision 2.0 instruct。登录用 QQ 或微信，不用粘 API key。",
+      "summary": "腾讯 Marvis 网关后的 8 个模型（DeepSeek V4.1 Flash / V4 Pro / V4 Flash、Hy3、Claude Sonnet 与 Opus 4.6、GPT-5.4、HY-Vision 2.0 instruct），用 QQ 或微信登录态直连，无需 API key。",
+      "version": "0.2.58",
+      "npmName": "@johorion/magpie-marvis",
       "providers": [
-        "kbot"
+        "marvis"
       ],
-      "paused": false,
+      "paused": true,
       "requirements": {
         "card": null,
         "realname": null,
@@ -31,10 +31,10 @@
       },
       "stars": 0,
       "topics": [],
-      "updatedAt": "2026-12-06T10:43:48Z",
-      "npmVersion": "0.2.0",
-      "icon": "data/icons/github-Johorion-magpie-quark-kbot-ca403697.png",
-      "install": "magpie plugin add github:Johorion/magpie-quark-kbot"
+      "updatedAt": "2026-12-06T16:17:02Z",
+      "npmVersion": "0.2.58",
+      "icon": "data/icons/github-Johorion-magpie-marvis-03e75ad6.png",
+      "install": "magpie plugin add github:Johorion/magpie-marvis"
     },
     {
       "provider": "github",
@@ -44,8 +44,8 @@
       "repoUrl": "https://github.com/Johorion/magpie-todesk-ai",
       "displayName": "ToDesk AI",
       "description": "Magpie provider plugin: ToDesk AI models (DeepSeek / GLM / Qwen / Step / Kimi) via the ToDesk AI desktop app session",
-      "summary": "把 ToDesk AI 桌面端里的模型接进 magpie。",
-      "version": "0.2.1",
+      "summary": "把 ToDesk AI 桌面端里的模型接进 magpie，对话可用（流式 + 整段）。",
+      "version": "0.4.0",
       "npmName": "@johorion/magpie-todesk-ai",
       "providers": [],
       "paused": false,
@@ -56,10 +56,37 @@
       },
       "stars": 0,
       "topics": [],
-      "updatedAt": "2026-12-06T10:24:16Z",
-      "npmVersion": "0.2.1",
+      "updatedAt": "2026-12-06T14:43:38Z",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-todesk-ai-f58878a3.png",
       "install": "magpie plugin add github:Johorion/magpie-todesk-ai"
+    },
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-quark-kbot",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-quark-kbot",
+      "displayName": "夸克 Kbot",
+      "description": "Magpie provider plugin: Quark Kbot models via Quark browser login (Qwen / DeepSeek / GLM / Kimi / MiniMax + Kbot Agent)",
+      "summary": "通过夸克浏览器登录授权，把 Kbot 的 Qwen3.8 / DeepSeek-V4 / GLM-5.3 / Kimi-K2.7 / MiniMax-M2.5 接进 magpie；支持 Kbot Agent 任务与积分额度显示。",
+      "version": "0.3.2",
+      "npmName": "@johorion/magpie-quark-kbot",
+      "providers": [
+        "quark"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [],
+      "updatedAt": "2026-12-06T11:38:59Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-quark-kbot-4609da0d.png",
+      "install": "magpie plugin add github:Johorion/magpie-quark-kbot"
     },
     {
       "provider": "github",
@@ -436,33 +463,6 @@
       "npmVersion": "0.1.16",
       "icon": "data/icons/github-Johorion-magpie-alysis-auth-9fa5b1d5.png",
       "install": "magpie plugin add github:Johorion/magpie-alysis-auth"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-marvis",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-marvis",
-      "displayName": "腾讯 Marvis TENCENT",
-      "description": "腾讯 Marvis（应用宝 AI 助手）背后的模型，走它的网关接进 magpie / OpenCode：DeepSeek V4.1 Flash / V4 Pro / V4 Flash、Hy3、Claude Sonnet 与 Opus 4.6、GPT-5.4、HY-Vision 2.0 instruct。登录用 QQ 或微信，不用粘 API key。",
-      "summary": "腾讯 Marvis 网关后的 8 个模型（DeepSeek V4.1 Flash / V4 Pro / V4 Flash、Hy3、Claude Sonnet 与 Opus 4.6、GPT-5.4、HY-Vision 2.0 instruct），用 QQ 或微信登录态直连，无需 API key。",
-      "version": "0.2.57",
-      "npmName": "@johorion/magpie-marvis",
-      "providers": [
-        "marvis"
-      ],
-      "paused": true,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [],
-      "updatedAt": "2026-12-05T04:19:17Z",
-      "npmVersion": "0.2.57",
-      "icon": "data/icons/github-Johorion-magpie-marvis-03e75ad6.png",
-      "install": "magpie plugin add github:Johorion/magpie-marvis"
     },
     {
       "provider": "github",
