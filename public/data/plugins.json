@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:49:08.474Z",
+  "generatedAt": "2026-12-06T10:51:20.949Z",
   "authors": [
     {
       "provider": "github",
@@ -15,12 +15,14 @@
       "repo": "magpie-quark-kbot",
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-quark-kbot",
-      "displayName": "magpie-quark-kbot",
-      "description": "magpie provider plugin: 夸克 Kbot（Qwen3.8 / DeepSeek-V4 / GLM-5.3 / Kimi / MiniMax + Kbot Agent）",
-      "summary": "magpie provider plugin: 夸克 Kbot（Qwen3.8 / DeepSeek-V4 / GLM-5.3 / Kimi / MiniMax + Kbot Agent）",
-      "version": null,
-      "npmName": null,
-      "providers": [],
+      "displayName": "夸克 Kbot",
+      "description": "Magpie provider plugin for 夸克 Kbot — 纯 HTTP 聊天/模型/额度（HMAC 签名），登录凭据可由夸克内核自动采集",
+      "summary": "纯 HTTP 接入夸克 Kbot：Qwen3.8 / DeepSeek-V4 / GLM-5.3 / Kimi / MiniMax，含额度与 Kbot Agent 之外的全部聊天能力；登录凭据可由夸克内核自动采集。",
+      "version": "0.2.0",
+      "npmName": "@johorion/magpie-quark-kbot",
+      "providers": [
+        "kbot"
+      ],
       "paused": false,
       "requirements": {
         "card": null,
@@ -30,8 +32,8 @@
       "stars": 0,
       "topics": [],
       "updatedAt": "2026-12-06T10:43:48Z",
-      "npmVersion": null,
-      "icon": null,
+      "npmVersion": "0.2.0",
+      "icon": "data/icons/github-Johorion-magpie-quark-kbot-ca403697.png",
       "install": "magpie plugin add github:Johorion/magpie-quark-kbot"
     },
     {
@@ -40,11 +42,11 @@
       "repo": "magpie-todesk-ai",
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-todesk-ai",
-      "displayName": "magpie-todesk-ai",
-      "description": "magpie provider plugin: ToDesk AI（DeepSeek-V4.1 / GLM-5.3 / Qwen-3.8 / Step-5 / Kimi）",
-      "summary": "magpie provider plugin: ToDesk AI（DeepSeek-V4.1 / GLM-5.3 / Qwen-3.8 / Step-5 / Kimi）",
-      "version": null,
-      "npmName": null,
+      "displayName": "ToDesk AI",
+      "description": "Magpie provider plugin: ToDesk AI models (DeepSeek / GLM / Qwen / Step / Kimi) via the ToDesk AI desktop app session",
+      "summary": "把 ToDesk AI 桌面端里的模型接进 magpie。",
+      "version": "0.2.1",
+      "npmName": "@johorion/magpie-todesk-ai",
       "providers": [],
       "paused": false,
       "requirements": {
@@ -55,8 +57,8 @@
       "stars": 0,
       "topics": [],
       "updatedAt": "2026-12-06T10:24:16Z",
-      "npmVersion": null,
-      "icon": null,
+      "npmVersion": "0.2.1",
+      "icon": "data/icons/github-Johorion-magpie-todesk-ai-f58878a3.png",
       "install": "magpie plugin add github:Johorion/magpie-todesk-ai"
     },
     {
@@ -92,12 +94,15 @@
       "repo": "magpie-yuankongai",
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-yuankongai",
-      "displayName": "magpie-yuankongai",
+      "displayName": "元空 AI",
       "description": "把元空AI 的两条产品线接进 magpie。酷表 ChatExcel（provider chatexcel）：浏览器登录或从本机导入，模型 deepseek-v4.1-flash，上下文 1,048,566、输出 65,536、支持推理，每天签到 1500 积分，积分不足返回 402 quota_exceeded。E2Sci（provider e2sci）：只支持浏览器登录，模型 e2sci-default，支持图片输入，每天签到 100,000 积分，走 E2SCI 会话 / turn 接口而不是 OpenAI 兼容网关。",
-      "summary": "把元空AI 的两条产品线接进 magpie。酷表 ChatExcel（provider chatexcel）：浏览器登录或从本机导入，模型 deepseek-v4.1-flash，上下文 1,048,566、输出 65,536、支持推理，每天签到 1500 积分，积分不足返回 402 quota_exceeded。E2Sci（provider e2sci）：只支持浏览器登录，模型 e2sci-default，支持图片输入，每天签到 100,000 积分，走 E2SCI 会话 / turn 接口而不是 OpenAI 兼容网关。",
-      "version": null,
-      "npmName": null,
-      "providers": [],
+      "summary": "magpie provider plugin for ChatExcel — browser login and local import, OpenAI-compatible chat completions.",
+      "version": "0.2.8",
+      "npmName": "magpie-yuankongai",
+      "providers": [
+        "chatexcel",
+        "e2sci"
+      ],
       "paused": false,
       "requirements": {
         "card": null,
@@ -107,8 +112,8 @@
       "stars": 0,
       "topics": [],
       "updatedAt": "2026-12-06T01:30:34Z",
-      "npmVersion": null,
-      "icon": null,
+      "npmVersion": "0.2.8",
+      "icon": "data/icons/github-Johorion-magpie-yuankongai-41a31a05.png",
       "install": "magpie plugin add github:Johorion/magpie-yuankongai"
     },
     {
@@ -386,11 +391,11 @@
       "repo": "magpie-ima-free-copilot",
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-ima-free-copilot",
-      "displayName": "magpie-ima-free-copilot",
-      "description": "magpie / OpenCode provider plugin for ima.copilot — 免费模型 + 扫码登录（本地增强版）",
-      "summary": "magpie / OpenCode provider plugin for ima.copilot — 免费模型 + 扫码登录（本地增强版）",
-      "version": null,
-      "npmName": null,
+      "displayName": "magpie-ima free&copilot",
+      "description": "magpie-ima free-coplite — 读取本机 ima.copilot 客户端登录态，免费 DeepSeek / HY 模型在 magpie 与 OpenCode 里可用；支持扫码登录、多账号与额度。",
+      "summary": "English | 简体中文",
+      "version": "0.4.0",
+      "npmName": "@johorion/magpie-ima-free-copilot",
       "providers": [],
       "paused": false,
       "requirements": {
@@ -401,8 +406,8 @@
       "stars": 0,
       "topics": [],
       "updatedAt": "2026-12-05T05:20:56Z",
-      "npmVersion": null,
-      "icon": null,
+      "npmVersion": "0.4.0",
+      "icon": "data/icons/github-Johorion-magpie-ima-free-copilot-d0f7ef0c.png",
       "install": "magpie plugin add github:Johorion/magpie-ima-free-copilot"
     },
     {
@@ -519,12 +524,14 @@
       "repo": "magpie-design",
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-design",
-      "displayName": "magpie-design",
-      "description": "magpie-design — 堆友 D.DESIGN 的模型接入 magpie / OpenCode",
-      "summary": "magpie-design — 堆友 D.DESIGN 的模型接入 magpie / OpenCode",
-      "version": null,
-      "npmName": null,
-      "providers": [],
+      "displayName": "堆友 D.DESIGN",
+      "description": "magpie-design — 堆友 D.DESIGN 的模型接入 magpie / OpenCode：浏览器登录（扫码），62 个模型，图像与视频生成。",
+      "summary": "magpie-design — 堆友 D.DESIGN 的模型接入 magpie / OpenCode：浏览器登录（扫码），62 个模型，图像与视频生成。",
+      "version": "0.3.4",
+      "npmName": "magpie-design",
+      "providers": [
+        "ddesign"
+      ],
       "paused": false,
       "requirements": {
         "card": null,
@@ -534,8 +541,8 @@
       "stars": 0,
       "topics": [],
       "updatedAt": "2026-12-05T04:02:05Z",
-      "npmVersion": null,
-      "icon": null,
+      "npmVersion": "0.3.4",
+      "icon": "data/icons/github-Johorion-magpie-design-25f3afe7.png",
       "install": "magpie plugin add github:Johorion/magpie-design"
     },
     {
@@ -706,12 +713,14 @@
       "repo": "magpie-ShadowBot",
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-ShadowBot",
-      "displayName": "magpie-ShadowBot",
-      "description": "magpie 插件",
-      "summary": "magpie 插件",
-      "version": null,
-      "npmName": null,
-      "providers": [],
+      "displayName": "影刀 ShadowBot",
+      "description": "影刀 RPA（ShadowBot）云端的 6 个模型，在 magpie 里直连 api.winrobot360.com 就能聊，不必开着桌面端；登录可以走浏览器，也可以从本机导入 —— 后者会读 127.0.0.1:42500 的账号接口，账号名与套餐取自 /api/v1/user/info/rich。",
+      "summary": "影刀 RPA（ShadowBot）云端的 6 个模型，在 magpie 里直连 api.winrobot360.com 就能聊，不必开着桌面端；登录可以走浏览器，也可以从本机导入 —— 后者会读 127.0.0.1:42500 的账号接口，账号名与套餐取自 /api/v1/user/info/rich。",
+      "version": "0.10.1",
+      "npmName": "@johorion/magpie-shadowbot",
+      "providers": [
+        "shadowbot"
+      ],
       "paused": false,
       "requirements": {
         "card": null,
@@ -721,8 +730,8 @@
       "stars": 3,
       "topics": [],
       "updatedAt": "2026-12-05T01:38:22Z",
-      "npmVersion": null,
-      "icon": null,
+      "npmVersion": "0.10.1",
+      "icon": "data/icons/github-Johorion-magpie-ShadowBot-e74e9c3b.png",
       "install": "magpie plugin add github:Johorion/magpie-ShadowBot"
     },
     {
