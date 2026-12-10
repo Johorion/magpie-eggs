@@ -219,6 +219,17 @@ async function detail(repo) {
     `${repo.name} ${repo.description} ${description} ${pickZh(entry?.summary)}`,
     repo.archived
   );
+  // config.json 的 statusLabels 可以给某个仓库换掉「风控严」这套措辞：
+  // 同一个 paused 状态，卡片上说什么、详情里说什么，逐仓库写。
+  const labelOverride = (config.statusLabels ?? {})[repo.name];
+  const pausedLabel =
+    labelOverride && typeof labelOverride.card === "string" && labelOverride.card.trim()
+      ? labelOverride.card.trim()
+      : undefined;
+  const pausedNote =
+    labelOverride && typeof labelOverride.detail === "string" && labelOverride.detail.trim()
+      ? labelOverride.detail.trim()
+      : undefined;
 
   let summary = pickZh(entry?.summary);
   let readmeText = null;
@@ -290,6 +301,8 @@ async function detail(repo) {
         ? magpie.providers
         : [],
     paused,
+    ...(pausedLabel ? { pausedLabel } : {}),
+    ...(pausedNote ? { pausedNote } : {}),
     requirements,
     stars: repo.stars,
     topics: repo.topics,
