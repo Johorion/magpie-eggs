@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T13:51:37.670Z",
+  "generatedAt": "2026-12-10T16:22:54.537Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,34 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-mira-plus",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-mira-plus",
+      "displayName": "Mira Plus",
+      "description": "Mira（Mirasim）中转供应商 for Magpie — fork of opencode-mirasim-auth 0.9.1 (MIT) with anti-risk request alignment.",
+      "summary": "在 opencode-mirasim-auth 0.9.1（Fim98，MIT）基础上扩展，保留原有签名 / 封包 / roster / 额度逻辑，只加防风控与客户端对齐。",
+      "version": "0.3.0",
+      "npmName": "magpie-mira-plus",
+      "providers": [],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "magpie-plugin",
+        "opencode-plugin"
+      ],
+      "updatedAt": "2026-12-10T16:21:15Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-mira-plus-5a8c1797.png",
+      "install": "magpie plugin add github:Johorion/magpie-mira-plus"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
