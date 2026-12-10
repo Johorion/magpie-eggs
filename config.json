@@ -11,7 +11,6 @@
   ],
   "include": [],
   "paused": [
-    "magpie-marvis",
     "magpie-accio-auth",
     "magpie-magicrew-auth",
     "magpie-infinall",

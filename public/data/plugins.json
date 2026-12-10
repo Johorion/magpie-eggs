@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:21:04.784Z",
+  "generatedAt": "2026-12-10T13:10:50.113Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,33 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-marvis",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-marvis",
+      "displayName": "腾讯 Marvis TENCENT",
+      "description": "腾讯 Marvis（应用宝 AI 助手）背后的模型，走它的网关接进 magpie / OpenCode：DeepSeek V4.1 Flash / V4 Pro / V4 Flash、Hy3、Claude Sonnet 与 Opus 4.6、GPT-5.4、HY-Vision 2.0 instruct。登录用 QQ 或微信，不用粘 API key。",
+      "summary": "腾讯 Marvis 网关后的模型（DeepSeek V4.1 Flash / V4 Flash / V3.2、Hy3、Hy4 与 HY-Vision 2.0、Qwen，以及服务端自动路由槽位），用 QQ 或微信登录态直连，无需 API key。",
+      "version": "0.2.60",
+      "npmName": "@johorion/magpie-marvis",
+      "providers": [
+        "marvis"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [],
+      "updatedAt": "2026-12-10T13:10:09Z",
+      "npmVersion": "0.2.60",
+      "icon": "data/icons/github-Johorion-magpie-marvis-03e75ad6.png",
+      "install": "magpie plugin add github:Johorion/magpie-marvis"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -258,33 +285,6 @@
       "npmVersion": "0.2.10",
       "icon": "data/icons/github-Johorion-magpie-PhanthyCode-78d2f9c5.png",
       "install": "magpie plugin add github:Johorion/magpie-PhanthyCode"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-marvis",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-marvis",
-      "displayName": "腾讯 Marvis TENCENT",
-      "description": "腾讯 Marvis（应用宝 AI 助手）背后的模型，走它的网关接进 magpie / OpenCode：DeepSeek V4.1 Flash / V4 Pro / V4 Flash、Hy3、Claude Sonnet 与 Opus 4.6、GPT-5.4、HY-Vision 2.0 instruct。登录用 QQ 或微信，不用粘 API key。",
-      "summary": "腾讯 Marvis 网关后的模型（DeepSeek V4.1 Flash / V4 Flash / V3.2、Hy3、Hy4 与 HY-Vision 2.0、Qwen，以及服务端自动路由槽位），用 QQ 或微信登录态直连，无需 API key。",
-      "version": "0.2.60",
-      "npmName": "@johorion/magpie-marvis",
-      "providers": [
-        "marvis"
-      ],
-      "paused": true,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [],
-      "updatedAt": "2026-12-08T15:05:41Z",
-      "npmVersion": "0.2.60",
-      "icon": "data/icons/github-Johorion-magpie-marvis-03e75ad6.png",
-      "install": "magpie plugin add github:Johorion/magpie-marvis"
     },
     {
       "provider": "github",
