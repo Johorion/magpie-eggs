@@ -26,6 +26,11 @@
       "card": false,
       "realname": false,
       "phone": true
+    },
+    "magpie-loomy-auth": {
+      "card": false,
+      "realname": false,
+      "phone": true
     }
   },
   "descriptions": {

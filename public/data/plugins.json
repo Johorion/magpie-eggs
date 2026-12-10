@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T13:10:50.113Z",
+  "generatedAt": "2026-12-10T13:51:37.670Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,33 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-loomy-auth",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-loomy-auth",
+      "displayName": "讯飞 Loomy",
+      "description": "讯飞 Loomy 接进 magpie：登录只走网络（短信或粘贴 session），官方客户端可以不装；聊天请求的请求头与官方逐条对齐，opencode 的 x-session-affinity 也在内；系统提示词不注入，凭据做脱敏与上游白名单，今日 / 永久 / 团队三个积分池按宿主的路由口径上报。",
+      "summary": "讯飞 Loomy：纯网络登录（短信 / 粘贴 session），不依赖官方客户端；聊天请求逐头复刻官方；不注入系统提示词；凭据脱敏与上游白名单加固；今日池 / 永久池 / 团队池按宿主路由语义上报。",
+      "version": "0.1.40",
+      "npmName": "@johorion/magpie-loomy-auth",
+      "providers": [
+        "loomy"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": false,
+        "realname": false,
+        "phone": true
+      },
+      "stars": 0,
+      "topics": [],
+      "updatedAt": "2026-12-10T13:51:01Z",
+      "npmVersion": "0.1.40",
+      "icon": "data/icons/github-Johorion-magpie-loomy-auth-f7b872fd.png",
+      "install": "magpie plugin add github:Johorion/magpie-loomy-auth"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -835,33 +862,6 @@
       "npmVersion": "0.1.6",
       "icon": "data/icons/github-Johorion-magpie-opc-auth-c5ce3224.png",
       "install": "magpie plugin add github:Johorion/magpie-opc-auth"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-loomy-auth",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-loomy-auth",
-      "displayName": "讯飞 Loomy",
-      "description": "讯飞 Loomy 接进 magpie：登录只走网络（短信或粘贴 session），官方客户端可以不装；聊天请求的请求头与官方逐条对齐，opencode 的 x-session-affinity 也在内；系统提示词不注入，凭据做脱敏与上游白名单，今日 / 永久 / 团队三个积分池按宿主的路由口径上报。",
-      "summary": "讯飞 Loomy：纯网络登录（短信 / 粘贴 session），不依赖官方客户端；聊天请求逐头复刻官方；不注入系统提示词；凭据脱敏与上游白名单加固；今日池 / 永久池 / 团队池按宿主路由语义上报。",
-      "version": "0.1.40",
-      "npmName": "@johorion/magpie-loomy-auth",
-      "providers": [
-        "loomy"
-      ],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [],
-      "updatedAt": "2026-12-05T04:19:11Z",
-      "npmVersion": "0.1.40",
-      "icon": "data/icons/github-Johorion-magpie-loomy-auth-f7b872fd.png",
-      "install": "magpie plugin add github:Johorion/magpie-loomy-auth"
     },
     {
       "provider": "github",
