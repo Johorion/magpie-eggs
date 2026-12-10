@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T16:22:54.537Z",
+  "generatedAt": "2026-12-10T16:24:21.867Z",
   "authors": [
     {
       "provider": "github",
@@ -33,7 +33,7 @@
         "opencode-plugin"
       ],
       "updatedAt": "2026-12-10T16:21:15Z",
-      "npmVersion": null,
+      "npmVersion": "0.3.0",
       "icon": "data/icons/github-Johorion-magpie-mira-plus-5a8c1797.png",
       "install": "magpie plugin add github:Johorion/magpie-mira-plus"
     },
