@@ -1,4 +1,4 @@
-﻿import { installFor, isPaused, isPluginRepo } from "../../shared/filters.mjs";
+import { installFor, isPaused, isPluginRepo } from "../../shared/filters.mjs";
 
 const matchesPluginRepo = isPluginRepo as (repo: {
   name?: string;
@@ -25,6 +25,10 @@ export interface Plugin {
   topics: string[];
   stars: number;
   paused: boolean;
+  /** paused 时卡片上那个红标写什么，默认「风控严」；config.json 的 statusLabels 可逐仓库覆盖 */
+  pausedLabel?: string | null;
+  /** paused 时详情页「状态」那一行写什么，默认跟卡片一致 */
+  pausedNote?: string | null;
   requirements?: {
     card?: boolean | null;
     realname?: boolean | null;

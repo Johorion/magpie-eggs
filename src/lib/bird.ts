@@ -4,7 +4,10 @@ const EASE = "cubic-bezier(.3, 0, .3, 1)";
 const STYLE_ID = "magpie-bird-style";
 const DEFS_ID = "magpie-bird-defs";
 
-type BirdWindow = Window & { magpieBird?: boolean };
+// 每个根节点只初始化一次（首页那只 + 卡片区漫游的一两只，各自独立）
+const inited = new WeakSet<ParentNode>();
+// 全局自增，避免多次调用给 <defs> 里塞重复的 mb-0/mb-1 id
+let pathSeq = 0;
 
 function ensureStyle() {
   if (document.getElementById(STYLE_ID)) return;
@@ -12,14 +15,18 @@ function ensureStyle() {
   style.id = STYLE_ID;
   style.textContent = `
 svg.mb { overflow: visible; }
-.mb .parts, .mb.wag .whole { display: none; }
-.mb.wag .parts { display: inline; }
+.mb .parts, .mb.wag .whole, .mb.flap .whole { display: none; }
+.mb.wag .parts, .mb.flap .parts { display: inline; }
 .mb .tail { transform-box: view-box; transform-origin: 14px 22px; }
 .mb .wing { transform-box: view-box; transform-origin: 30px 19.8px; }
 .mb .mb-b { transform-box: view-box; transform-origin: 26px 38px; }
 .mb.wag .tail { animation: mb-tail .9s ${EASE}; }
 .mb.wag .wing { animation: mb-wing .9s ${EASE}; }
 .mb.wag .mb-b { animation: mb-bob .9s ${EASE}; }
+.mb.flap .wing { animation: mb-flap .34s ease-in-out infinite; }
+.mb.flap .tail { animation: mb-tail-flap .68s ease-in-out infinite; }
+@keyframes mb-flap { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(26deg); } }
+@keyframes mb-tail-flap { 0%, 100% { transform: rotate(3deg); } 50% { transform: rotate(-6deg); } }
 @keyframes mb-wing { 0%, 100% { transform: none; } 12% { transform: rotate(10deg); } 26% { transform: rotate(-3deg); } 40% { transform: rotate(8deg); } 56% { transform: rotate(-2deg); } 72% { transform: rotate(3deg); } }
 @keyframes mb-tail { 0%, 100% { transform: none; } 18% { transform: rotate(16deg); } 36% { transform: rotate(-7deg); } 54% { transform: rotate(9deg); } 72% { transform: rotate(-3deg); } 86% { transform: rotate(2deg); } }
 @keyframes mb-bob { 0%, 100% { transform: none; } 18% { transform: rotate(-4deg); } 40% { transform: rotate(2deg); } 62% { transform: rotate(-1deg); } }`;
@@ -38,12 +45,11 @@ function ensureDefs() {
 }
 
 export function initMagpieBird(root: ParentNode = document) {
-  const win = window as BirdWindow;
-  if (win.magpieBird) return;
+  if (inited.has(root)) return;
   if (!matchMedia("(hover: hover) and (pointer: fine)").matches || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   const images = [...root.querySelectorAll<HTMLImageElement>('img[src$="/img/magpie.svg"]')];
   if (!images.length) return;
-  win.magpieBird = true;
+  inited.add(root);
   ensureStyle();
   const defs = ensureDefs();
   const drawings = new Map<string, Promise<string>>();
@@ -57,7 +63,7 @@ export function initMagpieBird(root: ParentNode = document) {
           const path = new DOMParser().parseFromString(text, "image/svg+xml").querySelector("path");
           const value = path?.getAttribute("d");
           if (!value) throw new Error("no path");
-          const id = `mb-${drawings.size}`;
+          const id = `mb-p${++pathSeq}`;
           const element = document.createElementNS(NS, "path");
           element.id = id;
           element.setAttribute("fill-rule", path?.getAttribute("fill-rule") || "evenodd");

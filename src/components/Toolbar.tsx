@@ -6,7 +6,7 @@ import type { Provider } from "@/lib/data";
 import { ownerKey } from "@/lib/keys";
 import { cn } from "@/lib/utils";
 
-export type Filter = "all" | "active" | "starred" | "paused";
+export type Filter = "all" | "active" | "starred" | "paused" | "maintenance";
 export type Sort = "updated" | "name" | "oldest";
 
 export interface AuthorOption {
@@ -32,7 +32,9 @@ export const FILTERS: { value: Filter; label: string }[] = [
   { value: "all", label: "全部" },
   { value: "active", label: "可用" },
   { value: "starred", label: "收藏" },
-  { value: "paused", label: "维护" }
+  { value: "paused", label: "风控严" },
+  // 「风控严」之外，config.json 的 statusLabels 把状态明确写成「维护」的那些（如天禧AI）
+  { value: "maintenance", label: "维护" }
 ];
 
 const keyOf = (author: AuthorOption) => ownerKey(author.provider, author.owner);
@@ -77,6 +79,7 @@ export function Toolbar({
       <div className="scrollbar-none -mx-1 flex min-w-0 max-w-full gap-1.5 overflow-x-auto px-1 pb-0.5">
         {FILTERS.map((item) => {
           const active = filter === item.value;
+          const danger = item.value === "paused";
           return (
             <button
               key={item.value}
@@ -85,9 +88,13 @@ export function Toolbar({
               aria-pressed={active}
               className={cn(
                 "inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs whitespace-nowrap transition-[color,background-color,border-color,transform] duration-150 active:scale-[0.97]",
-                active
-                  ? "border-ink/30 bg-card font-medium text-ink shadow-[0_1px_2px_rgb(0_0_0_/_0.04)]"
-                  : "border-border bg-card text-ink-3 hover:border-ink/20 hover:text-ink"
+                danger
+                  ? active
+                    ? "border-red-500/60 bg-red-500/10 font-medium text-red-600 dark:text-red-400"
+                    : "border-red-500/35 bg-card text-red-600/80 hover:border-red-500/55 hover:text-red-600 dark:text-red-400/80 dark:hover:text-red-400"
+                  : active
+                    ? "border-ink/30 bg-card font-medium text-ink shadow-[0_1px_2px_rgb(0_0_0_/_0.04)]"
+                    : "border-border bg-card text-ink-3 hover:border-ink/20 hover:text-ink"
               )}
             >
               {item.label}

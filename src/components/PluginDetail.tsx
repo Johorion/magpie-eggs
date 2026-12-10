@@ -106,7 +106,7 @@ function Fact({
 }: {
   label: string;
   children: React.ReactNode;
-  tone?: "ok" | "muted" | "warn";
+  tone?: "ok" | "muted" | "warn" | "danger";
   mono?: boolean;
 }) {
   return (
@@ -120,9 +120,11 @@ function Fact({
             ? "text-emerald-600 dark:text-emerald-400"
             : tone === "warn"
               ? "text-amber-600 dark:text-amber-400"
-              : tone === "muted"
-                ? "text-ink-2"
-                : "text-ink"
+              : tone === "danger"
+                ? "text-red-600 dark:text-red-400"
+                : tone === "muted"
+                  ? "text-ink-2"
+                  : "text-ink"
         )}
       >
         {children}
@@ -162,8 +164,10 @@ function FactCard({
         </div>
 
         <div className="divide-y divide-border/60">
-          <Fact label="状态" tone={plugin.paused ? "warn" : "ok"}>
-            {plugin.paused ? "维护中 · 谨慎安装" : "可用"}
+          <Fact label="状态" tone={plugin.paused ? "danger" : "ok"}>
+            {plugin.paused
+              ? [plugin.pausedLabel || "风控严", plugin.pausedNote].filter(Boolean).join(" · ")
+              : "可用"}
           </Fact>
           <Fact label="版本" mono>
             {plugin.version || "未知"}
@@ -410,8 +414,9 @@ export function PluginDetail({
         {(providers.length > 0 || topics.length > 0 || plugin.paused) && (
           <div className="mt-4 flex flex-wrap gap-1.5">
             {plugin.paused && (
-              <span className="rounded-full border border-border bg-bg-2 px-2.5 py-1 text-[12px] text-ink-3">
-                维护中
+              // 有自定义 statusLabel 就只显示它（如天禧AI 的「维护」），否则用「风控严」
+              <span className="rounded-full border border-red-500/40 bg-red-500/10 px-2.5 py-1 text-[12px] font-medium text-red-600 dark:text-red-400">
+                {plugin.pausedLabel || "风控严"}
               </span>
             )}
             {providers.map((p) => (

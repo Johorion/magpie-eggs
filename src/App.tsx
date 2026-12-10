@@ -17,6 +17,7 @@ import { GithubMark } from "@/components/GithubMark";
 import { GithubDialog } from "@/components/GithubDialog";
 import { IntroGate } from "@/components/IntroGate";
 import { MagpieBird } from "@/components/MagpieBird";
+import { RoamingMagpie } from "@/components/RoamingMagpie";
 import { PluginCard } from "@/components/PluginCard";
 import { PluginDetail } from "@/components/PluginDetail";
 import { Guide } from "@/components/Guide";
@@ -469,7 +470,8 @@ const starKey = (plugin: Plugin) => `${plugin.owner}/${plugin.repo}`.toLowerCase
       all: filteredPlugins.length,
       active: filteredPlugins.filter((plugin) => !plugin.paused).length,
       starred: filteredPlugins.filter((plugin) => isStarred(plugin)).length,
-      paused: filteredPlugins.filter((plugin) => plugin.paused).length
+      paused: filteredPlugins.filter((plugin) => plugin.paused).length,
+      maintenance: filteredPlugins.filter((plugin) => plugin.paused && Boolean(plugin.pausedLabel)).length
     }),
     [filteredPlugins, favorites]
   );
@@ -479,6 +481,7 @@ const starKey = (plugin: Plugin) => `${plugin.owner}/${plugin.repo}`.toLowerCase
     const filtered = filteredPlugins.filter((plugin) => {
       if (filter === "active" && plugin.paused) return false;
       if (filter === "paused" && !plugin.paused) return false;
+      if (filter === "maintenance" && !(plugin.paused && plugin.pausedLabel)) return false;
       if (filter === "starred" && !isStarred(plugin)) return false;
       if (!q) return true;
       const haystack = [
@@ -767,10 +770,17 @@ writeGithubToken("");
 
   return (
     <TooltipProvider delayDuration={200}>
-      <div className="flex min-h-dvh flex-col bg-background">
-<header
+      <div className="relative flex min-h-dvh flex-col bg-background">
+        {/* 背景光晕：让顶栏的 backdrop-blur 有东西可糊，玻璃材质才看得出来 */}
+        <div aria-hidden className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+          <div className="absolute -top-40 left-[8%] size-[520px] rounded-full bg-[radial-gradient(circle_at_center,rgba(120,140,255,0.28),transparent_70%)] blur-3xl" />
+          <div className="absolute -top-24 right-[6%] size-[460px] rounded-full bg-[radial-gradient(circle_at_center,rgba(255,170,120,0.22),transparent_70%)] blur-3xl" />
+          <div className="absolute top-[45%] -left-32 size-[560px] rounded-full bg-[radial-gradient(circle_at_center,rgba(140,220,200,0.18),transparent_70%)] blur-3xl" />
+        </div>
+
+        <header
           className={cn(
-            "sticky top-0 z-40 glass transition-[background-color,border-color] duration-300",
+            "sticky top-0 z-40 bg-background/55 backdrop-blur-xl backdrop-saturate-150 transition-[background-color,border-color] duration-300 supports-[backdrop-filter]:bg-background/45",
             scrolled && "border-b border-border/80"
           )}
         >
@@ -1021,7 +1031,13 @@ writeGithubToken("");
               </h2>
             </div>
             <div
-              className="sticky top-[60px] z-30 -mx-4 mt-5 px-4 py-2 sm:-mx-6 sm:px-6"
+              className={cn(
+                "sticky top-[60px] z-30 -mx-4 mt-5 px-4 py-2 sm:-mx-6 sm:px-6",
+                // 玻璃只做在里面那块圆角面板上。外层如果也铺背景，就会变成一条生硬的白矩形
+                // （负边距让它横贯整页），看起来像贴了张白纸而不是玻璃。
+                "transition-[filter] duration-300",
+                scrolledDown && "drop-shadow-[0_10px_22px_rgba(0,0,0,0.10)]",
+              )}
               data-collapsed={collapsed}
               data-scrolled={scrolledDown}
             >
@@ -1033,7 +1049,7 @@ writeGithubToken("");
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.16, ease: "easeOut" }}
                   onClick={() => setPanelExpanded(true)}
-                  className="inline-flex h-10 w-full items-center gap-2 rounded-full border border-border bg-card/95 px-4 sm:h-9 text-[12.5px] text-ink-3 shadow-[0_1px_2px_rgba(0,0,0,0.06),0_8px_24px_-16px_rgba(0,0,0,0.3)] backdrop-blur-xl transition-colors hover:border-ink-3/40 sm:w-auto"
+                  className="inline-flex h-10 w-full items-center gap-2 rounded-full border border-border bg-card/70 px-4 backdrop-blur-2xl backdrop-saturate-150 sm:h-9 text-[12.5px] text-ink-3 shadow-[0_1px_2px_rgba(0,0,0,0.06),0_8px_24px_-16px_rgba(0,0,0,0.3)] transition-colors hover:border-ink-3/40 sm:w-auto"
                 >
                   <SlidersHorizontal className="size-3.5" />
 <span className="truncate font-medium text-ink">
@@ -1050,7 +1066,12 @@ writeGithubToken("");
                   initial={{ opacity: 0, y: -6 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.16, ease: "easeOut" }}
-                  className="rounded-[16px] border border-border bg-card/95 p-3 shadow-[0_1px_2px_rgba(0,0,0,0.05),0_12px_32px_-20px_rgba(0,0,0,0.35)] backdrop-blur-xl"
+                  className={cn(
+                "rounded-[16px] border border-border p-3 backdrop-blur-2xl backdrop-saturate-150",
+                // 95% 不透明的「卡面」等于一块实心板，玻璃看不出来；降到 70 才有材质感
+                "bg-card/70 shadow-[0_1px_2px_rgba(0,0,0,0.05),0_12px_32px_-20px_rgba(0,0,0,0.35)]",
+                "supports-[backdrop-filter]:bg-card/60",
+              )}
                 >
                   <Toolbar
                     query={query}
@@ -1086,7 +1107,11 @@ writeGithubToken("");
                 ))}
               </div>
             ) : sortedPlugins.length ? (
-              <div className="grid grid-cols-1 items-stretch gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
+              <div
+                className="relative grid grid-cols-1 items-stretch gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3"
+                data-roam-area
+              >
+                <RoamingMagpie />
                 {sortedPlugins.map((plugin, index) => (
                   <div key={`${plugin.provider}:${plugin.owner}/${plugin.repo}`} className="h-full min-w-0">
                     <PluginCard

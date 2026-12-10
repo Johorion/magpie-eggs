@@ -171,14 +171,14 @@ export function IntroGate({ seconds, sample, canOpenInMagpie }: IntroGateProps) 
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.22, ease: "easeOut" }}
-          className="fixed inset-0 z-[100] overflow-y-auto overscroll-contain bg-black/45 p-3 sm:p-6"
+          className="fixed inset-0 z-[100] overflow-y-auto overscroll-contain bg-black/45 p-3 backdrop-blur-sm sm:p-6"
         >
           <div className="mx-auto flex min-h-full w-full max-w-[440px] items-center justify-center">
             <motion.div
               initial={{ opacity: 0, y: 14, scale: 0.985 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
-              className="w-full rounded-[20px] border-border/70 bg-card p-5 text-ink shadow-[0_24px_80px_-24px_rgba(0,0,0,0.5)] sm:p-6"
+              className="w-full rounded-[20px] border-border/70 bg-card/72 p-5 text-ink shadow-[0_24px_80px_-24px_rgba(0,0,0,0.5)] backdrop-blur-2xl backdrop-saturate-150 supports-[backdrop-filter]:bg-card/62 sm:p-6"
             >
               <div className="flex items-center gap-2">
                 <AuthorAvatar src="owner.png" name="M" className="size-6 rounded-md border" />

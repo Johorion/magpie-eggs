@@ -163,8 +163,13 @@ function PluginCardBase({
 
         <CardContent className="flex h-[54px] flex-wrap content-start gap-1.5 overflow-hidden px-4 pb-4 sm:px-5">
           {plugin.paused && (
-            <Badge variant="outline" className="text-ink-3">
-              维护
+            // 仓库自己有 statusLabels 就只显示它（如天禧AI 的「维护」）；没有才用默认「风控严」。
+            // 两个标签同时挂上去会让人以为这是两条独立状态。
+            <Badge
+              variant="outline"
+              className="border-red-500/40 font-medium text-red-600 dark:text-red-400"
+            >
+              {plugin.pausedLabel || "风控严"}
             </Badge>
           )}
           {plugin.version && (
