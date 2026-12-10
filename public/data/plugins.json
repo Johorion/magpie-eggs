@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T07:16:55.751Z",
+  "generatedAt": "2026-12-10T07:27:22.839Z",
   "authors": [
     {
       "provider": "github",
@@ -24,6 +24,8 @@
         "infinall"
       ],
       "paused": true,
+      "pausedLabel": "维护",
+      "pausedNote": "限流风控 · 暂不可用",
       "requirements": {
         "card": null,
         "realname": null,
@@ -124,14 +126,16 @@
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-surething",
       "displayName": "智能体 SureThing",
-      "description": "magpie / OpenCode provider plugin for SureThing (surething.io): paste one agent webhook URL and that business agent shows up as a model, with the chat request rewritten into the webhook POST and its reply streamed back.",
+      "description": "把 SureThing agent 的 webhook URL 接成 magpie 里的模型：聊天请求改写成 webhook POST，回复按 SSE 流回。功能可用，但目前单点 webhook、无工具通道，属于「能用但不推荐日常挂」的状态。",
       "summary": "粘贴一条 SureThing agent 的 webhook URL，这个业务 agent 就变成 magpie 里的一个模型：聊天请求改写成 webhook POST，回复按 SSE 流式返回。",
       "version": "0.1.2",
       "npmName": "magpie-surething",
       "providers": [
         "surething"
       ],
-      "paused": false,
+      "paused": true,
+      "pausedLabel": "维护",
+      "pausedNote": "可用但不推荐",
       "requirements": {
         "card": null,
         "realname": null,
