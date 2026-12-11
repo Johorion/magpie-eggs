@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:49:19.376Z",
+  "generatedAt": "2026-12-11T06:55:50.799Z",
   "authors": [
     {
       "provider": "github",
@@ -18,7 +18,7 @@
       "displayName": "WorkBuddy 双端",
       "description": "WorkBuddy 国内版 + 国际版一个包两个供应商 for Magpie：与客户端版本对齐、登录续期、设备身份、节流与隐藏型号。",
       "summary": "一个包两个供应商：WorkBuddy 国内版与国际版各一个 provider。浏览器 / 桌面 / API Key 登录，模型目录随账号更新，含隐藏型号、登录续期、设备身份与请求节流。",
-      "version": "0.3.3",
+      "version": "0.3.4",
       "npmName": "@johorion/magpie-workbuddy",
       "providers": [
         "workbuddy",
@@ -35,9 +35,9 @@
         "magpie-plugin",
         "opencode-plugin"
       ],
-      "updatedAt": "2026-12-11T06:48:47Z",
-      "npmVersion": "0.3.3",
-      "icon": null,
+      "updatedAt": "2026-12-11T06:52:56Z",
+      "npmVersion": "0.3.5",
+      "icon": "data/icons/github-Johorion-magpie-workbuddy-61c3c881.png",
       "install": "magpie plugin add github:Johorion/magpie-workbuddy"
     },
     {
