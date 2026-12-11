@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T07:00:54.446Z",
+  "generatedAt": "2026-12-11T08:38:23.320Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,35 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-astudio-full",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-astudio-full",
+      "displayName": "AStudio",
+      "description": "AStudio (iFLYTEK Astron Studio) sign-in as an OpenCode/magpie provider: browser/desktop sign-in, one account-pool slot per account, live model catalog over the Responses model gateway. 风控严：请求必须与官方桌面端对齐（clientVersion / studioVersion / clientType / X-Client-Type / 官方 UA），未对齐易触发 401/403/429。",
+      "summary": "AStudio（讯飞星辰）供应商：网页/桌面端登录，走 Responses 网关的实时模型目录。风控严：请求必须与官方桌面端对齐（clientVersion / studioVersion / clientType / 官方 UA），否则易被 401/403/429。",
+      "version": "0.3.0",
+      "npmName": "magpie-astudio-full",
+      "providers": [
+        "astudio"
+      ],
+      "paused": true,
+      "pausedLabel": "风控严",
+      "pausedNote": "风控严：请求需与官方桌面端对齐（clientVersion / studioVersion / clientType / 官方 UA），未对齐易 401/403/429",
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [],
+      "updatedAt": "2026-12-11T08:35:13Z",
+      "npmVersion": "0.3.0",
+      "icon": "data/icons/github-Johorion-magpie-astudio-full-1692fac3.png",
+      "install": "magpie plugin add github:Johorion/magpie-astudio-full"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
