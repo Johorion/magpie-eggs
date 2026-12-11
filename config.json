@@ -14,7 +14,8 @@
     "magpie-accio-auth",
     "magpie-magicrew-auth",
     "magpie-infinall",
-    "magpie-surething"
+    "magpie-surething",
+    "magpie-astudio-full"
   ],
   "requirements": {
     "magpie-codearts": {
@@ -61,6 +62,10 @@
     "magpie-surething": {
       "card": "维护",
       "detail": "可用但不推荐"
+    },
+    "magpie-astudio-full": {
+      "card": "风控严",
+      "detail": "风控严：请求需与官方桌面端对齐（clientVersion / studioVersion / clientType / 官方 UA），未对齐易 401/403/429"
     }
   }
 }
