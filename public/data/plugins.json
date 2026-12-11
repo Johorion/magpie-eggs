@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T16:24:21.867Z",
+  "generatedAt": "2026-12-11T00:18:52.464Z",
   "authors": [
     {
       "provider": "github",
@@ -27,7 +27,7 @@
         "realname": null,
         "phone": null
       },
-      "stars": 0,
+      "stars": 1,
       "topics": [
         "magpie-plugin",
         "opencode-plugin"
