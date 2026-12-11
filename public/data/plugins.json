@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:55:50.799Z",
+  "generatedAt": "2026-12-11T06:59:48.038Z",
   "authors": [
     {
       "provider": "github",
@@ -12,13 +12,40 @@
     {
       "provider": "github",
       "owner": "Johorion",
+      "repo": "magpie-loomy-auth",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-loomy-auth",
+      "displayName": "讯飞 Loomy",
+      "description": "讯飞 Loomy 接进 magpie：微信扫码 / 短信 / 粘贴 session 三种纯网络登录，官方客户端可以不装；聊天请求头逐条对齐官方（含 x-session-affinity / traceparent）；系统提示词不注入；凭据脱敏与上游白名单；今日 / 永久 / 团队三个积分池按宿主路由口径上报；可选「锁住永久积分」。",
+      "summary": "讯飞 Loomy：纯网络登录（短信 / 粘贴 session），不依赖官方客户端；聊天请求逐头复刻官方；不注入系统提示词；凭据脱敏与上游白名单加固；今日池 / 永久池 / 团队池按宿主路由语义上报。",
+      "version": "0.5.3",
+      "npmName": "@johorion/magpie-loomy-auth",
+      "providers": [
+        "loomy"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": false,
+        "realname": false,
+        "phone": true
+      },
+      "stars": 0,
+      "topics": [],
+      "updatedAt": "2026-12-11T06:57:21Z",
+      "npmVersion": "0.5.3",
+      "icon": "data/icons/github-Johorion-magpie-loomy-auth-856b3b3b.png",
+      "install": "magpie plugin add github:Johorion/magpie-loomy-auth"
+    },
+    {
+      "provider": "github",
+      "owner": "Johorion",
       "repo": "magpie-workbuddy",
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-workbuddy",
       "displayName": "WorkBuddy 双端",
       "description": "WorkBuddy 国内版 + 国际版一个包两个供应商 for Magpie：与客户端版本对齐、登录续期、设备身份、节流与隐藏型号。",
       "summary": "一个包两个供应商：WorkBuddy 国内版与国际版各一个 provider。浏览器 / 桌面 / API Key 登录，模型目录随账号更新，含隐藏型号、登录续期、设备身份与请求节流。",
-      "version": "0.3.4",
+      "version": "0.3.5",
       "npmName": "@johorion/magpie-workbuddy",
       "providers": [
         "workbuddy",
@@ -39,89 +66,6 @@
       "npmVersion": "0.3.5",
       "icon": "data/icons/github-Johorion-magpie-workbuddy-61c3c881.png",
       "install": "magpie plugin add github:Johorion/magpie-workbuddy"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-workbuddy-intl",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-workbuddy-intl",
-      "displayName": "WorkBuddy 国际版",
-      "description": "WorkBuddy 国际版 Magpie provider — 国际版（www.workbuddy.ai / 5.12.4，CLI 2.181.0），与客户端版本对齐，含登录续期。",
-      "summary": "国际版（www.workbuddy.ai / 5.12.4，CLI 2.181.0）。登录方式与社区版一致（浏览器 / 桌面 / API Key），含 access token 到期自动续期（POST /v2/plugin/auth/token/refresh）。",
-      "version": "0.3.3",
-      "npmName": "magpie-workbuddy-intl",
-      "providers": [],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [
-        "magpie-plugin",
-        "opencode-plugin"
-      ],
-      "updatedAt": "2026-12-11T06:34:34Z",
-      "npmVersion": "0.3.3",
-      "icon": null,
-      "install": "magpie plugin add github:Johorion/magpie-workbuddy-intl"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-workbuddy-cn",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-workbuddy-cn",
-      "displayName": "WorkBuddy 国内版",
-      "description": "WorkBuddy 国内版 Magpie provider — 国内版（copilot.tencent.com / 5.12.3，CLI 2.181.0），与客户端版本对齐，含登录续期。",
-      "summary": "国内版（copilot.tencent.com / 5.12.3，CLI 2.181.0）。登录方式与社区版一致（浏览器 / 桌面 / API Key），含 access token 到期自动续期（POST /v2/plugin/auth/token/refresh）。",
-      "version": "0.3.3",
-      "npmName": "magpie-workbuddy-cn",
-      "providers": [],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [
-        "magpie-plugin",
-        "opencode-plugin"
-      ],
-      "updatedAt": "2026-12-11T06:34:25Z",
-      "npmVersion": "0.3.3",
-      "icon": null,
-      "install": "magpie plugin add github:Johorion/magpie-workbuddy-cn"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-loomy-auth",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-loomy-auth",
-      "displayName": "讯飞 Loomy",
-      "description": "讯飞 Loomy 接进 magpie：微信扫码 / 短信 / 粘贴 session 三种纯网络登录，官方客户端可以不装；聊天请求头逐条对齐官方（含 x-session-affinity / traceparent）；系统提示词不注入；凭据脱敏与上游白名单；今日 / 永久 / 团队三个积分池按宿主路由口径上报；可选「锁住永久积分」。",
-      "summary": "讯飞 Loomy：纯网络登录（短信 / 粘贴 session），不依赖官方客户端；聊天请求逐头复刻官方；不注入系统提示词；凭据脱敏与上游白名单加固；今日池 / 永久池 / 团队池按宿主路由语义上报。",
-      "version": "0.5.2",
-      "npmName": "@johorion/magpie-loomy-auth",
-      "providers": [
-        "loomy"
-      ],
-      "paused": false,
-      "requirements": {
-        "card": false,
-        "realname": false,
-        "phone": true
-      },
-      "stars": 0,
-      "topics": [],
-      "updatedAt": "2026-12-11T03:54:23Z",
-      "npmVersion": "0.5.2",
-      "icon": "data/icons/github-Johorion-magpie-loomy-auth-856b3b3b.png",
-      "install": "magpie plugin add github:Johorion/magpie-loomy-auth"
     },
     {
       "provider": "github",
