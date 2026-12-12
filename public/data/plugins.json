@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T16:37:53.031Z",
+  "generatedAt": "2026-12-12T16:43:34.634Z",
   "authors": [
     {
       "provider": "github",
@@ -18,7 +18,7 @@
       "displayName": "WorkRally",
       "description": "WorkRally 的 magpie 供应商：纯 HTTP 接入，不常驻浏览器；支持浏览器登录与 cookie 导入，提供聊天、任务与积分额度。",
       "summary": "magpie-WorkRally：把 WorkRally 接进 magpie。纯 HTTP 运行，不启动常驻浏览器；支持浏览器登录与 cookie 导入，提供聊天、任务与积分额度。",
-      "version": "0.1.13",
+      "version": "0.1.14",
       "npmName": "magpie-workrally",
       "providers": [
         "workrally"
@@ -31,8 +31,8 @@
       },
       "stars": 0,
       "topics": [],
-      "updatedAt": "2026-12-12T16:01:14Z",
-      "npmVersion": "0.1.13",
+      "updatedAt": "2026-12-12T16:38:22Z",
+      "npmVersion": "0.1.14",
       "icon": "data/icons/github-Johorion-magpie-workrally-96db1150.png",
       "install": "magpie plugin add github:Johorion/magpie-workrally"
     },
