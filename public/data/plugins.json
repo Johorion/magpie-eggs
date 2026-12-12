@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T16:01:59.266Z",
+  "generatedAt": "2026-12-12T16:37:53.031Z",
   "authors": [
     {
       "provider": "github",
@@ -32,7 +32,7 @@
       "stars": 0,
       "topics": [],
       "updatedAt": "2026-12-12T16:01:14Z",
-      "npmVersion": null,
+      "npmVersion": "0.1.13",
       "icon": "data/icons/github-Johorion-magpie-workrally-96db1150.png",
       "install": "magpie plugin add github:Johorion/magpie-workrally"
     },
@@ -59,7 +59,7 @@
       "stars": 0,
       "topics": [],
       "updatedAt": "2026-12-12T16:00:56Z",
-      "npmVersion": null,
+      "npmVersion": "0.1.16",
       "icon": "data/icons/github-Johorion-magpie-Floatboat-6ccae972.png",
       "install": "magpie plugin add github:Johorion/magpie-Floatboat"
     },
@@ -86,7 +86,7 @@
       "stars": 0,
       "topics": [],
       "updatedAt": "2026-12-12T16:00:51Z",
-      "npmVersion": null,
+      "npmVersion": "0.3.5",
       "icon": "data/icons/github-Johorion-magpie-xiaoyiwork-ed386f6f.png",
       "install": "magpie plugin add github:Johorion/magpie-xiaoyiwork"
     },
