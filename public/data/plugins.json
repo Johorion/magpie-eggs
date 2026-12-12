@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:46:49.182Z",
+  "generatedAt": "2026-12-12T16:01:59.266Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,87 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-workrally",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-workrally",
+      "displayName": "WorkRally",
+      "description": "WorkRally 的 magpie 供应商：纯 HTTP 接入，不常驻浏览器；支持浏览器登录与 cookie 导入，提供聊天、任务与积分额度。",
+      "summary": "magpie-WorkRally：把 WorkRally 接进 magpie。纯 HTTP 运行，不启动常驻浏览器；支持浏览器登录与 cookie 导入，提供聊天、任务与积分额度。",
+      "version": "0.1.13",
+      "npmName": "magpie-workrally",
+      "providers": [
+        "workrally"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [],
+      "updatedAt": "2026-12-12T16:01:14Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-workrally-96db1150.png",
+      "install": "magpie plugin add github:Johorion/magpie-workrally"
+    },
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-Floatboat",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-Floatboat",
+      "displayName": "Floatboat",
+      "description": "Floatboat 的 magpie 供应商：接入 Floatboat 桌面端背后的 New API 网关，支持浏览器登录或导入本机客户端会话，聊天走官方加密鉴权，模型目录随上游刷新。",
+      "summary": "magpie-Floatboat：把 Floatboat 桌面端背后的 New API 网关接进 magpie。浏览器登录或从本机客户端导入，用会话换网关 key，再走官方加密鉴权转发对话；模型目录随上游刷新，积分以文字窗口显示。",
+      "version": "0.1.16",
+      "npmName": "@johorion/magpie-floatboat",
+      "providers": [
+        "floatboat"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [],
+      "updatedAt": "2026-12-12T16:00:56Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-Floatboat-6ccae972.png",
+      "install": "magpie plugin add github:Johorion/magpie-Floatboat"
+    },
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-xiaoyiwork",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-xiaoyiwork",
+      "displayName": "小艺Work",
+      "description": "小艺Work（华为 HAG 模型网关）的 magpie 供应商：复用本机小艺Work 桌面客户端的登录态，无需 API key，提供实时模型目录与聊天。",
+      "summary": "magpie-XiaoyiWork：把「小艺Work」桌面端背后的华为 HAG 模型网关接进 magpie，复用本机客户端登录态，无需 API key，模型目录实时拉取。",
+      "version": "0.3.5",
+      "npmName": "@johorion/magpie-xiaoyiwork",
+      "providers": [
+        "xiaoyiwork"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [],
+      "updatedAt": "2026-12-12T16:00:51Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-xiaoyiwork-ed386f6f.png",
+      "install": "magpie plugin add github:Johorion/magpie-xiaoyiwork"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -123,60 +204,6 @@
       "npmVersion": "0.3.1",
       "icon": "data/icons/github-Johorion-magpie-mira-plus-5a8c1797.png",
       "install": "magpie plugin add github:Johorion/magpie-mira-plus"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-xiaoyiwork",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-xiaoyiwork",
-      "displayName": "小艺Work",
-      "description": "This plugin connects magpie to the model gateway from Huawei HAG. The XiaoyiWork desktop client uses this gateway. The plugin reuses the sign-in record that the client keeps on this machine. The plugin does not need an API key.",
-      "summary": "magpie-XiaoyiWork：把「小艺Work」桌面端背后的华为 HAG 模型网关接进 magpie，复用本机客户端登录态，无需 API key。",
-      "version": "0.3.1",
-      "npmName": "@johorion/magpie-xiaoyiwork",
-      "providers": [
-        "xiaoyiwork"
-      ],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [],
-      "updatedAt": "2026-12-11T02:30:09Z",
-      "npmVersion": null,
-      "icon": "data/icons/github-Johorion-magpie-xiaoyiwork-ed386f6f.png",
-      "install": "magpie plugin add github:Johorion/magpie-xiaoyiwork"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-Floatboat",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-Floatboat",
-      "displayName": "Floatboat",
-      "description": "magpie-Floatboat 把 Floatboat 桌面端背后的 New API 模型网关接进 magpie。支持浏览器登录与从本机客户端导入，聊天走官方 FBK1 加密鉴权。模型目录来自桌面端 0.7.2 的官方目录，运行时尝试从上游刷新。",
-      "summary": "magpie-Floatboat：把 Floatboat 桌面端背后的 New API 网关接进 magpie。浏览器登录或从本机客户端导入，用会话换网关的 sk- key，再用官方 FBK1 加密鉴权转发对话。模型目录取桌面端 0.7.2 官方表，并尝试从上游刷新；积分用文字窗口显示。",
-      "version": "0.1.14",
-      "npmName": "@johorion/magpie-floatboat",
-      "providers": [
-        "floatboat"
-      ],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [],
-      "updatedAt": "2026-12-11T02:28:53Z",
-      "npmVersion": null,
-      "icon": "data/icons/github-Johorion-magpie-Floatboat-f356df65.png",
-      "install": "magpie plugin add github:Johorion/magpie-Floatboat"
     },
     {
       "provider": "github",
