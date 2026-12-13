@@ -1,14 +1,39 @@
 {
-  "generatedAt": "2026-12-12T23:24:35.395Z",
+  "generatedAt": "2026-12-13T09:35:46.835Z",
   "authors": [
     {
       "provider": "github",
       "owner": "Johorion",
-      "avatar": "data/authors/github-Johorion.png"
+      "avatar": null
     }
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-Jet-Hub",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-Jet-Hub",
+      "displayName": "Jet Hub",
+      "description": "把 deepseek-harness-codearts 的路由中枢原样跑在 magpie 里：内嵌 cordis 容器、32 家 provider、账号池与静默续期、积分选号、本地 OpenAI 兼容网关，凭据直接共用 DSH 的 .credentials.yaml，不依赖 DSH 进程。本次已接入 QuWork、Today 两家新渠道。",
+      "summary": "把 deepseek-harness-codearts 的路由中枢原样装进 magpie：内嵌 cordis 容器运行本体，复用账号池、静默续期、积分选号与本地 OpenAI 兼容网关，凭据直接共用 DSH 的 .credentials.yaml，不依赖 DSH 进程。已接入 QuWork、Today。",
+      "version": "1.1.1",
+      "npmName": "@johorion/magpie-jet-hub",
+      "providers": [],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [],
+      "updatedAt": "2026-12-13T09:32:06Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-Jet-Hub-8fdea5ea.png",
+      "install": "magpie plugin add github:Johorion/magpie-Jet-Hub"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -898,31 +923,6 @@
       "npmVersion": "0.4.1",
       "icon": "data/icons/github-Johorion-magpie-dclaw-d611aeee.png",
       "install": "magpie plugin add github:Johorion/magpie-dclaw"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-Jet-Hub",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-Jet-Hub",
-      "displayName": "magpie-Jet-Hub",
-      "description": "deepseek-harness-codearts 这个插件本体没有重写，而是原样跑在 magpie 里：内嵌 cordis 容器加载本体（24 家 provider 的路由中枢），由它自己开一个只监听回环的 OpenAI 兼容网关，magpie 只负责转发。账号池、静默续期、按积分选号都沿用本体，凭据直接读 DSH 的 .credentials.yaml，不需要 DSH 进程在场。",
-      "summary": "deepseek-harness-codearts 这个插件本体没有重写，而是原样跑在 magpie 里：内嵌 cordis 容器加载本体（24 家 provider 的路由中枢），由它自己开一个只监听回环的 OpenAI 兼容网关，magpie 只负责转发。账号池、静默续期、按积分选号都沿用本体，凭据直接读 DSH 的 .credentials.yaml，不需要 DSH 进程在场。",
-      "version": "1.0.0",
-      "npmName": "@johorion/magpie-jet-hub",
-      "providers": [],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [],
-      "updatedAt": "2026-12-05T05:23:28Z",
-      "npmVersion": "1.0.0",
-      "icon": "data/icons/github-Johorion-magpie-Jet-Hub-8fdea5ea.png",
-      "install": "magpie plugin add github:Johorion/magpie-Jet-Hub"
     },
     {
       "provider": "github",
