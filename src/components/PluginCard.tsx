@@ -225,17 +225,9 @@ function PluginCardBase({
                   没检测到本机 magpie 时退回复制安装命令。 */}
               <button
                 type="button"
-                onClick={canOpenInMagpie ? openInMagpie : copyInstall}
-                aria-label={
-                  canOpenInMagpie
-                    ? `在 magpie 中安装 ${plugin.displayName || plugin.repo}`
-                    : `复制 ${plugin.displayName || plugin.repo} 的安装命令`
-                }
-                title={
-                  canOpenInMagpie
-                    ? "在 magpie 面板中打开，由你确认安装"
-                    : "没检测到本机 magpie，点击复制安装命令"
-                }
+                onClick={openInMagpie}
+                aria-label={`在 magpie 中安装 ${plugin.displayName || plugin.repo}`}
+                title="在 magpie 面板中打开，由你确认安装；没装上时会自动复制安装命令"
                 className="inline-flex h-7 items-center gap-1 rounded-full bg-ink px-3 text-[12.5px] font-medium text-background transition-opacity hover:opacity-88 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink/30 active:scale-[0.97]"
               >
                 <AppWindow className="size-3" />

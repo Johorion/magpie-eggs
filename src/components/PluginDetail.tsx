@@ -248,7 +248,7 @@ function FactCard({
         门槛（绑卡 / 实名 / 手机号）按仓库自述提取；仓库没写明的标「未标注」，不代表不需要。
       </p>
 
-      {canOpenInMagpie && plugin.npmVersion ? (
+      {plugin.npmVersion || plugin.npmName ? (
         <button
           type="button"
           onClick={() => installOrCopy(plugin, canOpenInMagpie)}
@@ -480,7 +480,7 @@ export function PluginDetail({
                 {copied ? "已复制" : "复制"}
               </span>
             </button>
-            {canOpenInMagpie && plugin.npmVersion ? (
+            {plugin.npmVersion || plugin.npmName ? (
               <Row
                 label="在 magpie 中打开"
                 value="按 Install 安装"

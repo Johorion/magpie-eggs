@@ -80,13 +80,12 @@ export function IntroGate({ seconds, sample, canOpenInMagpie }: IntroGateProps) 
 
   function installNow() {
     if (!sample) return;
-    // 与 PluginCard 的 installOrCopy 同一套规则：magpie 深链只认 npm 包名，
-    // 没发布到 npm 的插件发过去只会空转，直接把命令复制走。
-    if (!sample.npmVersion) {
+    const name = sample.npmName ?? sample.repo;
+    if (!name) {
       void navigator.clipboard?.writeText(sample.install ?? install);
       return;
     }
-    window.location.href = `magpie://plugin?name=${encodeURIComponent(sample.npmName ?? sample.repo)}`;
+    window.location.href = `magpie://plugin?name=${encodeURIComponent(name)}`;
   }
 
   useEffect(() => {
@@ -220,23 +219,19 @@ export function IntroGate({ seconds, sample, canOpenInMagpie }: IntroGateProps) 
                     >
                       <Copy className="size-3.5" />
                     </Button>
-                    {canOpenInMagpie ? (
-                      <Button
-                        size="icon"
-                        className="size-8 shrink-0"
-                        aria-label="在 magpie 中安装"
-                        disabled={!hasSample}
-                        title="在 magpie 中打开，按 Install"
-                        onClick={installNow}
-                      >
-                        <AppWindow className="size-3.5" />
-                      </Button>
-                    ) : null}
+                    <Button
+                      size="icon"
+                      className="size-8 shrink-0"
+                      aria-label="在 magpie 中安装"
+                      disabled={!hasSample}
+                      title="在 magpie 中打开，按 Install"
+                      onClick={installNow}
+                    >
+                      <AppWindow className="size-3.5" />
+                    </Button>
                   </div>
                   <p className="text-xs text-ink-3">
-                    {canOpenInMagpie
-                      ? "右侧按钮会在 magpie 里打开插件页，按 Install 完成。"
-                      : "手机/平板没有本机 magpie：复制命令，在装了 magpie 的终端里执行。"}
+                    右侧按钮会在 magpie 里打开插件页，按 Install 完成；没有本机 magpie 时用左侧复制命令。
                   </p>
                 </section>
 

@@ -13,11 +13,8 @@ import type { Plugin } from "./data";
 export function installOrCopy(plugin: Plugin | undefined, canOpenInMagpie: boolean) {
   if (!plugin) return;
 
-  // 没发布到 npm 的插件，深链发过去只会「即将上线」空转，直接把能用的命令复制走。
-  if (!plugin.npmVersion) {
-    void copyWithToast(plugin.install, "安装命令已复制，粘到终端回车即可");
-    return;
-  }
+  // 深链只认包名：npmName 优先，没有就用仓库名（很多插件包名就是仓库名）。
+  // 没发布到 npm 时 magpie 会提示找不到包，比静默复制更明确。
 
   // 不用 canOpenInMagpie 当闸门：它来自页面探测 http://127.0.0.1:3425/，
   // 而 magpie 网关对带 Origin 头的请求一律 403（只放行 Origin: http://localhost），
@@ -25,6 +22,10 @@ export function installOrCopy(plugin: Plugin | undefined, canOpenInMagpie: boole
   // 现在有 npm 包就直接试深链，1.2 秒后页面还在前台才复制兜底。
   // canOpenInMagpie 只影响文案，不再阻断跳转。
   const name = plugin.npmName ?? plugin.repo;
+  if (!name) {
+    void copyWithToast(plugin.install, "安装命令已复制，粘到终端回车即可");
+    return;
+  }
   window.location.href = `magpie://plugin?name=${encodeURIComponent(name)}`;
   window.setTimeout(() => {
     if (document.visibilityState === "visible" && document.hasFocus()) {
