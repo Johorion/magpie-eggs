@@ -44,10 +44,55 @@ async function readLocalJson(file) {
   }
 }
 
+// raw.githubusercontent.com 在国内常见「DNS 能解析、TCP 全超时」，一挂就是全站数据洗空：
+// package.json 读不到 → displayName/version/npmName 全 null，图标也下载不到。
+// 镜像走前缀代理，镜像 URL = 前缀 + 完整原始 URL；直连优先，失败再逐个换。
+const RAW_MIRRORS = (process.env.MAGPIE_RAW_MIRRORS || "https://ghproxy.net/,https://gh-proxy.com/")
+  .split(",")
+  .map((item) => item.trim())
+  .filter(Boolean);
+const RAW_TIMEOUT = 20_000;
+
+function rawCandidates(url) {
+  if (!/^https:\/\/raw\.githubusercontent\.com\//.test(url)) return [url];
+  return [url, ...RAW_MIRRORS.map((prefix) => `${prefix}${url}`)];
+}
+
+async function fetchRaw(url, init = {}) {
+  for (const candidate of rawCandidates(url)) {
+    try {
+      const res = await fetch(candidate, { ...init, signal: AbortSignal.timeout(RAW_TIMEOUT) });
+      if (res.ok) {
+        if (candidate !== url) console.warn(`  ~ raw 走镜像 ${candidate.slice(0, 40)}…`);
+        return res;
+      }
+    } catch {
+      // 换下一个候选
+    }
+  }
+  return null;
+}
+
 async function text(url) {
   try {
-    const res = await get(url, "text/plain");
-    return await res.text();
+    const res = await fetchRaw(url, { headers: { "user-agent": UA, accept: "text/plain" } });
+    if (res) return await res.text();
+  } catch {
+    // 落到 contents API
+  }
+  // 最后一层：raw 与镜像全挂时走 api.github.com/repos/{o}/{r}/contents/{path}（本机实测通）。
+  const m = url.match(/^https:\/\/raw\.githubusercontent\.com\/([^/]+)\/([^/]+)\/([^/]+)\/(.+)$/);
+  if (!m) return null;
+  const [, owner, repo, ref, file] = m;
+  try {
+    const res = await get(
+      `https://api.github.com/repos/${owner}/${repo}/contents/${file}?ref=${ref}`,
+      "application/vnd.github+json"
+    );
+    const data = await res.json();
+    if (!data?.content) return null;
+    console.warn(`  ~ ${repo}/${file} 走 contents API`);
+    return Buffer.from(data.content, data.encoding === "base64" ? "base64" : "utf8").toString("utf8");
   } catch {
     return null;
   }
@@ -116,12 +161,8 @@ async function writeIcon(plugin) {
     buffer = dataUriToBuffer(value);
   } else {
     const url = /^https?:\/\//.test(value) ? value : `${plugin.rawBase}/${value.replace(/^\.?\//, "")}`;
-    try {
-      const res = await fetch(url, { headers: { "user-agent": UA } });
-      if (res.ok) buffer = Buffer.from(await res.arrayBuffer());
-    } catch {
-      buffer = null;
-    }
+    const res = await fetchRaw(url, { headers: { "user-agent": UA } });
+    if (res) buffer = Buffer.from(await res.arrayBuffer());
   }
   if (!buffer?.length) return null;
 
@@ -188,11 +229,15 @@ async function detail(repo) {
       : `https://raw.githubusercontent.com/${repo.owner}/${repo.name}/${repo.branch}`;
 
   const pkgText = await text(`${rawBase}/package.json`);
+  // 读不到 package.json 说明 raw 通道断了，不是这个仓库没有包。
+  // 以前这里静默产出 displayName=仓库名、version=null 的空壳，一次网络故障就能把
+  // 51 个插件的版本/图标/名称全洗掉。现在直接抛错，交给失败计数拦住写盘。
+  if (!pkgText) throw new Error("读不到 package.json（raw 通道全部不可用）");
   let pkg = null;
   try {
-    pkg = pkgText ? JSON.parse(pkgText) : null;
+    pkg = JSON.parse(pkgText);
   } catch {
-    pkg = null;
+    throw new Error("package.json 解析失败");
   }
 
   const entryText = repo.provider === "github" ? await text(`${rawBase}/registry-entry.json`) : null;
@@ -533,10 +578,21 @@ async function magpieReleases() {
 
 const releases = await magpieReleases();
 if (!releases) console.warn("! 没读到 magpie 发行列表，前端会用 config.json 里的兜底值");
+// magpie 一天发上百个版本，100 条 release 可能全在 24h 冷却期内，stable 就选不出来。
+// 这时不能把 stable 写成 null —— 前端会退到 config.json 里早已过期的兜底值。
+// 沿用上一版快照的 stable，宁可旧一点也不让它掉档。
+const previousVersions = await readLocalJson(path.join(OUT_DIR, "versions.json"));
+const stableFallback =
+  releases?.stable?.version ??
+  (typeof previousVersions?.stable === "string" && previousVersions.stable ? previousVersions.stable : null);
 const versions = {
-  ...(releases ? { latest: releases.latest.version, stable: releases.stable?.version ?? null } : {}),
+  ...(releases ? { latest: releases.latest.version } : {}),
+  stable: stableFallback,
   fetchedAt: new Date().toISOString()
 };
+if (releases && !releases.stable?.version && stableFallback) {
+  console.warn(`! 24h 内没有满足冷却期的版本，stable 沿用上一版 ${stableFallback}`);
+}
 await writeFile(
   path.join(OUT_DIR, "versions.json"),
   `${JSON.stringify(
