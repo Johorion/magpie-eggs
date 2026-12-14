@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:51:13.390Z",
+  "generatedAt": "2026-12-14T02:36:21.670Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,33 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-tdocs",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-tdocs",
+      "displayName": "腾讯文档",
+      "description": "腾讯文档 AI 的 magpie 供应商：浏览器登录 docs.qq.com 复用本机登录态，走 agentgateway 的 AG-UI 事件流，提供聊天、任务与积分额度。",
+      "summary": "magpie-tdocs：把腾讯文档 AI 接进 magpie。浏览器登录 docs.qq.com、复用本机登录态，不需要 API key；模型目录实时拉取，聊天走 AG-UI 事件流，额度按积分显示。",
+      "version": "0.1.9",
+      "npmName": "@johorion/magpie-tdocs",
+      "providers": [
+        "tdocs"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [],
+      "updatedAt": "2026-12-14T02:28:00Z",
+      "npmVersion": "0.1.9",
+      "icon": "data/icons/github-Johorion-magpie-tdocs-2c4eef95.png",
+      "install": "magpie plugin add github:Johorion/magpie-tdocs"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
