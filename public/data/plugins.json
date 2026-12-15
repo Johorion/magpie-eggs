@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:54:54.510Z",
+  "generatedAt": "2026-12-15T15:59:02.610Z",
   "authors": [
     {
       "provider": "github",
@@ -29,8 +29,8 @@
       },
       "stars": 0,
       "topics": [],
-      "updatedAt": "2026-12-15T15:54:09Z",
-      "npmVersion": null,
+      "updatedAt": "2026-12-15T15:58:21Z",
+      "npmVersion": "0.1.2",
       "icon": "data/icons/github-Johorion-magpie-bohrium-4b9e4cc8.png",
       "install": "magpie plugin add github:Johorion/magpie-bohrium"
     },
