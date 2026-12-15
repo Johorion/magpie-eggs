@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T02:34:11.339Z",
+  "generatedAt": "2026-12-15T02:54:28.219Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,33 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-loomy-auth",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-loomy-auth",
+      "displayName": "讯飞 Loomy",
+      "description": "讯飞 Loomy 接进 magpie：微信扫码 / 短信 / 粘贴 session 三种纯网络登录，官方客户端可以不装；聊天请求头逐条对齐官方（含 x-session-affinity / traceparent）；系统提示词不注入；凭据脱敏与上游白名单；今日 / 永久 / 团队三个积分池按宿主路由口径上报；可选「锁住永久积分」。",
+      "summary": "讯飞 Loomy：纯网络登录（短信 / 粘贴 session），不依赖官方客户端；聊天请求逐头复刻官方；不注入系统提示词；凭据脱敏与上游白名单加固；今日池 / 永久池 / 团队池按宿主路由语义上报。",
+      "version": "0.5.7",
+      "npmName": "@johorion/magpie-loomy-auth",
+      "providers": [
+        "loomy"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": false,
+        "realname": false,
+        "phone": true
+      },
+      "stars": 0,
+      "topics": [],
+      "updatedAt": "2026-12-15T02:52:24Z",
+      "npmVersion": "0.5.7",
+      "icon": "data/icons/github-Johorion-magpie-loomy-auth-856b3b3b.png",
+      "install": "magpie plugin add github:Johorion/magpie-loomy-auth"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -255,33 +282,6 @@
       "npmVersion": "0.3.0",
       "icon": "data/icons/github-Johorion-magpie-astudio-full-1692fac3.png",
       "install": "magpie plugin add github:Johorion/magpie-astudio-full"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-loomy-auth",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-loomy-auth",
-      "displayName": "讯飞 Loomy",
-      "description": "讯飞 Loomy 接进 magpie：微信扫码 / 短信 / 粘贴 session 三种纯网络登录，官方客户端可以不装；聊天请求头逐条对齐官方（含 x-session-affinity / traceparent）；系统提示词不注入；凭据脱敏与上游白名单；今日 / 永久 / 团队三个积分池按宿主路由口径上报；可选「锁住永久积分」。",
-      "summary": "讯飞 Loomy：纯网络登录（短信 / 粘贴 session），不依赖官方客户端；聊天请求逐头复刻官方；不注入系统提示词；凭据脱敏与上游白名单加固；今日池 / 永久池 / 团队池按宿主路由语义上报。",
-      "version": "0.5.3",
-      "npmName": "@johorion/magpie-loomy-auth",
-      "providers": [
-        "loomy"
-      ],
-      "paused": false,
-      "requirements": {
-        "card": false,
-        "realname": false,
-        "phone": true
-      },
-      "stars": 0,
-      "topics": [],
-      "updatedAt": "2026-12-11T06:57:21Z",
-      "npmVersion": "0.5.3",
-      "icon": "data/icons/github-Johorion-magpie-loomy-auth-856b3b3b.png",
-      "install": "magpie plugin add github:Johorion/magpie-loomy-auth"
     },
     {
       "provider": "github",
