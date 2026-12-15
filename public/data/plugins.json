@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:40:12.773Z",
+  "generatedAt": "2026-12-15T00:21:14.808Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,33 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-nuwax",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-nuwax",
+      "displayName": "女娲 Nuwax",
+      "description": "女娲 Nuwax 的 magpie 供应商：纯 HTTP 接入 nuwax.com，支持浏览器登录、ticket 导入、智能体对话与额度查询。",
+      "summary": "女娲 Nuwax（nuwax.com）的 magpie 渠道插件。纯 HTTP 接入，不启动桌面端进程；浏览器登录或 ticket 导入，支持智能体对话与额度查询。",
+      "version": "0.1.1",
+      "npmName": "@johorion/magpie-nuwax",
+      "providers": [
+        "nuwax"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [],
+      "updatedAt": "2026-12-15T00:17:05Z",
+      "npmVersion": "0.1.1",
+      "icon": "data/icons/github-Johorion-magpie-nuwax-1745c990.png",
+      "install": "magpie plugin add github:Johorion/magpie-nuwax"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
