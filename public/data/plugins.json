@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:24:45.436Z",
+  "generatedAt": "2026-12-15T01:27:05.788Z",
   "authors": [
     {
       "provider": "github",
@@ -32,7 +32,7 @@
       "stars": 0,
       "topics": [],
       "updatedAt": "2026-12-15T01:23:31Z",
-      "npmVersion": null,
+      "npmVersion": "0.1.0",
       "icon": "data/icons/github-Johorion-magpie-deveco-7481dbd9.png",
       "install": "magpie plugin add github:Johorion/magpie-deveco"
     },
