@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T00:21:14.808Z",
+  "generatedAt": "2026-12-15T01:24:45.436Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,33 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-deveco",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-deveco",
+      "displayName": "华为 DevEco Code",
+      "description": "华为 DevEco Code（CodeGenie）的 magpie 供应商：华为账号浏览器登录或 JWT 导入，动态模型目录、DevEco 网关协议兼容修正、纯文本模型收图自动转视觉、积分与额度显示。",
+      "summary": "把华为 DevEco Code（CodeGenie）接进 magpie：华为账号浏览器登录或粘贴 JWT，模型目录实时拉取，DevEco 网关协议修正、纯文本模型收图自动转视觉、积分与额度显示。",
+      "version": "0.1.0",
+      "npmName": "@johorion/magpie-deveco",
+      "providers": [
+        "deveco"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": true,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [],
+      "updatedAt": "2026-12-15T01:23:31Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-deveco-7481dbd9.png",
+      "install": "magpie plugin add github:Johorion/magpie-deveco"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
