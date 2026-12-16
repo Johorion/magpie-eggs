@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:09:38.453Z",
+  "generatedAt": "2026-12-16T16:13:07.252Z",
   "authors": [
     {
       "provider": "github",
@@ -16,9 +16,9 @@
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-sophteam",
       "displayName": "Sophteam",
-      "description": "magpie / OpenCode 供应商插件：用 Cookie 登录 Sophteam（sophteam.sophnet.com），把频道里的 Agent 聊天当成模型调用 —— 发消息、轮询收集 Agent 回复、支持流式。",
-      "summary": "把 Sophteam（sophteam.sophnet.com）网页版频道聊天接成 magpie 供应商：粘贴 Cookie 登录，频道就是模型，发消息后收集 Agent 回复并支持流式返回。",
-      "version": "0.1.7",
+      "description": "magpie / OpenCode 供应商插件：把 Sophteam（sophteam.sophnet.com）网页版频道聊天接成模型 —— 浏览器登录（邀请链接）或本机 SophCode 客户端导入，频道即模型，显示背后模型与倍率，含余额/用量额度。",
+      "summary": "把 Sophteam（sophteam.sophnet.com）网页版频道聊天接成 magpie 供应商：浏览器登录（带邀请链接）或从本机 SophCode 客户端导入，频道就是模型，显示背后模型与倍率，含余额与用量额度。",
+      "version": "0.1.8",
       "npmName": "magpie-sophteam",
       "providers": [
         "sophteam"
