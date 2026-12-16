@@ -4,6 +4,7 @@ import { AppWindow, ArrowRight, Copy } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { copyWithToast } from "@/lib/clipboard";
+import { magpieLinkName } from "@/lib/install";
 import type { Plugin } from "@/lib/data";
 import { storageKeys } from "@/lib/storage";
 import { AuthorAvatar } from "@/components/AuthorAvatar";
@@ -80,7 +81,7 @@ export function IntroGate({ seconds, sample, canOpenInMagpie }: IntroGateProps) 
 
   function installNow() {
     if (!sample) return;
-    const name = sample.npmName ?? sample.repo;
+    const name = magpieLinkName(sample);
     if (!name) {
       void navigator.clipboard?.writeText(sample.install ?? install);
       return;

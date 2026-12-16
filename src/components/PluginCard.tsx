@@ -219,10 +219,9 @@ function PluginCardBase({
               {plugin.stars > 0 ? ` · ★ ${plugin.stars}` : ""}
             </span>
             <div className="flex shrink-0 items-center gap-1.5">
-              {/* 深链只认 npm 包名（magpie 的原话：magpie://plugin links name a package）。
-                  没发布到 npm 的插件也走深链，把仓库名当包名交给 magpie 去 npm 查；
-                  查不到时 magpie 会给提示，比静默复制命令更清楚。
-                  没检测到本机 magpie 时退回复制安装命令。 */}
+              {/* 深链只认 npm 包名或 github:owner/repo（magpie 的原话：magpie://plugin links name a plugin:
+                  magpie://plugin?name=<npm package or github:owner/repo>）。GitHub 仓库走 github: 规格，
+                  打开的是详情弹窗，用户点 Install 从仓库装最新代码；没检测到本机 magpie 时退回复制安装命令。 */}
               <button
                 type="button"
                 onClick={openInMagpie}

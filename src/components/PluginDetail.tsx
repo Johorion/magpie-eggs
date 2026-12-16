@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import type { Plugin, Snapshot } from "@/lib/data";
 import { copyWithToast } from "@/lib/clipboard";
-import { installOrCopy } from "@/lib/install";
+import { installOrCopy, magpieLinkName } from "@/lib/install";
 import { formatDate, initialOf } from "@/lib/format";
 import { cn } from "@/lib/utils";
 import { Markdown } from "@/components/Markdown";
@@ -218,7 +218,11 @@ function FactCard({
               <p className="text-[11.5px] text-ink-3">需要</p>
               <p className="mt-1 text-[12.5px] leading-relaxed text-ink-2">
                 magpie 本体 + 该服务自己的账号
-                {plugin.npmVersion ? "；已发布到 npm，可直接深链安装" : "；未发布到 npm，只能复制命令安装"}
+                {plugin.provider === "github"
+                  ? "；GitHub 安装：深链在 magpie 里打开详情，点 Install 从仓库装最新版"
+                  : plugin.npmVersion
+                    ? "；已发布到 npm，可直接深链安装"
+                    : "；未发布到 npm，只能复制命令安装"}
               </p>
             </div>
           </div>
@@ -248,7 +252,7 @@ function FactCard({
         门槛（绑卡 / 实名 / 手机号）按仓库自述提取；仓库没写明的标「未标注」，不代表不需要。
       </p>
 
-      {plugin.npmVersion || plugin.npmName ? (
+      {magpieLinkName(plugin) ? (
         <button
           type="button"
           onClick={() => installOrCopy(plugin, canOpenInMagpie)}
@@ -480,7 +484,7 @@ export function PluginDetail({
                 {copied ? "已复制" : "复制"}
               </span>
             </button>
-            {plugin.npmVersion || plugin.npmName ? (
+            {magpieLinkName(plugin) ? (
               <Row
                 label="在 magpie 中打开"
                 value="按 Install 安装"

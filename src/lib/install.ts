@@ -2,26 +2,27 @@ import { copyWithToast } from "./clipboard";
 import type { Plugin } from "./data";
 
 /**
- * 点「安装」时优先调起本机 magpie。
- *
- * magpie 的深链只认 npm 包名（二进制里的原话：
- * "magpie://plugin links name a package: magpie://plugin?name=<npm package>"），
- * 传 github:owner/repo 会被当成无效链接丢掉。所以这里始终用 npm 包名。
+ * magpie 的深链只接受两种名字：npm 包名，或 github:owner/repo。
+ * GitHub 仓库一律用 github:owner/repo —— 走仓库最新代码，npm 落后 / 未发布也能装到最新版；
+ * Gitee 仓库只能回退到 npm（且 npmVersion 必须是当前版本），否则直接复制安装命令。
+ */
+export function magpieLinkName(plugin: Plugin | undefined): string {
+  if (!plugin) return "";
+  if (plugin.provider === "github" && plugin.owner && plugin.repo) {
+    return `github:${plugin.owner}/${plugin.repo}`;
+  }
+  if (plugin.npmVersion && plugin.npmName) return plugin.npmName;
+  return "";
+}
+
+/**
+ * 点「安装」时优先调起本机 magpie，打开该插件的详情弹窗，由用户点 Install。
  *
  * 深链之后 1.2 秒如果页面还在前台（说明 magpie 没接管），把安装命令复制到剪贴板兜底。
  */
 export function installOrCopy(plugin: Plugin | undefined, canOpenInMagpie: boolean) {
   if (!plugin) return;
-
-  // 深链只认包名：npmName 优先，没有就用仓库名（很多插件包名就是仓库名）。
-  // 没发布到 npm 时 magpie 会提示找不到包，比静默复制更明确。
-
-  // 不用 canOpenInMagpie 当闸门：它来自页面探测 http://127.0.0.1:3425/，
-  // 而 magpie 网关对带 Origin 头的请求一律 403（只放行 Origin: http://localhost），
-  // 浏览器从 https 页面探测必然失败 —— 结果是「明明装了 magpie，按钮却只复制命令」。
-  // 现在有 npm 包就直接试深链，1.2 秒后页面还在前台才复制兜底。
-  // canOpenInMagpie 只影响文案，不再阻断跳转。
-  const name = plugin.npmName ?? plugin.repo;
+  const name = magpieLinkName(plugin);
   if (!name) {
     void copyWithToast(plugin.install, "安装命令已复制，粘到终端回车即可");
     return;
