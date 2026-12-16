@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:30:49.026Z",
+  "generatedAt": "2026-12-16T04:45:05.490Z",
   "authors": [
     {
       "provider": "github",
@@ -18,7 +18,7 @@
       "displayName": "Bohrium 科研助手",
       "description": "magpie / OpenCode 供应商插件：反代 Bohrium（玻尔·深势科技 AI for Science）的 Science Navigator 科研 AI 助手，把 /bohrapi 的 session/chat_agent 事件流转成 OpenAI chat completions；支持读取本机浏览器登录态或粘贴 token，附额度卡片与抓包校准脚本。",
       "summary": "把 玻尔·科学空间（Bohrium SciX / Science Navigator，深势科技 DP Technology） 接进 magpie / OpenCode 的供应商插件。一个插件同时打通两条上游对话通道，外加光子 / 套餐 / 邀请进度、每日任务、多账号池——全部走 magpie 标准的 config / auth / provider.models / loader / usage / checkin 钩子。",
-      "version": "0.1.6",
+      "version": "0.2.4",
       "npmName": "magpie-bohrium",
       "providers": [],
       "paused": false,
@@ -29,7 +29,7 @@
       },
       "stars": 1,
       "topics": [],
-      "updatedAt": "2026-12-16T03:30:01Z",
+      "updatedAt": "2026-12-16T04:44:27Z",
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-bohrium-4b9e4cc8.png",
       "install": "magpie plugin add github:Johorion/magpie-bohrium"
