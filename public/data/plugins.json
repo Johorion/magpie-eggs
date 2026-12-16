@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:45:05.490Z",
+  "generatedAt": "2026-12-16T06:29:17.866Z",
   "authors": [
     {
       "provider": "github",
@@ -28,7 +28,9 @@
         "phone": null
       },
       "stars": 1,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-16T04:44:27Z",
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-bohrium-4b9e4cc8.png",
@@ -55,7 +57,9 @@
         "phone": true
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-15T02:52:24Z",
       "npmVersion": "0.5.7",
       "icon": "data/icons/github-Johorion-magpie-loomy-auth-856b3b3b.png",
@@ -113,7 +117,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-15T01:23:31Z",
       "npmVersion": "0.1.0",
       "icon": "data/icons/github-Johorion-magpie-deveco-7481dbd9.png",
@@ -140,7 +146,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-15T00:17:05Z",
       "npmVersion": "0.1.1",
       "icon": "data/icons/github-Johorion-magpie-nuwax-1745c990.png",
@@ -167,7 +175,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-14T02:28:00Z",
       "npmVersion": "0.1.9",
       "icon": "data/icons/github-Johorion-magpie-tdocs-2c4eef95.png",
@@ -192,7 +202,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-13T09:32:06Z",
       "npmVersion": "1.1.1",
       "icon": "data/icons/github-Johorion-magpie-Jet-Hub-8fdea5ea.png",
@@ -219,7 +231,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-12T16:38:22Z",
       "npmVersion": "0.1.14",
       "icon": "data/icons/github-Johorion-magpie-workrally-96db1150.png",
@@ -246,7 +260,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-12T16:00:56Z",
       "npmVersion": "0.1.16",
       "icon": "data/icons/github-Johorion-magpie-Floatboat-6ccae972.png",
@@ -273,7 +289,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-12T16:00:51Z",
       "npmVersion": "0.3.5",
       "icon": "data/icons/github-Johorion-magpie-xiaoyiwork-ed386f6f.png",
@@ -302,7 +320,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-11T08:35:13Z",
       "npmVersion": "0.3.0",
       "icon": "data/icons/github-Johorion-magpie-astudio-full-1692fac3.png",
@@ -359,7 +379,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-11T02:27:40Z",
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-monkeycode-f55ea26e.png",
@@ -386,7 +408,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-10T13:10:09Z",
       "npmVersion": "0.2.60",
       "icon": "data/icons/github-Johorion-magpie-marvis-03e75ad6.png",
@@ -414,7 +438,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-10T11:15:37Z",
       "npmVersion": "0.6.2",
       "icon": "data/icons/github-Johorion-magpie-qwenwork-affiliate-c2540c14.png",
@@ -472,7 +498,9 @@
         "phone": true
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-10T02:00:04Z",
       "npmVersion": "0.1.41",
       "icon": "data/icons/github-Johorion-magpie-dumate-max-09df4f69.png",
@@ -497,7 +525,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-10T00:54:49Z",
       "npmVersion": "0.3.11",
       "icon": "data/icons/github-Johorion-magpie-musicbuddy-1a929f5a.png",
@@ -524,7 +554,9 @@
         "phone": null
       },
       "stars": 4,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-10T00:53:05Z",
       "npmVersion": "0.10.1",
       "icon": "data/icons/github-Johorion-magpie-ShadowBot-e74e9c3b.png",
@@ -582,7 +614,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-09T05:05:33Z",
       "npmVersion": "0.1.7",
       "icon": "data/icons/github-Johorion-magpie-tianxi-eae83ac7.png",
@@ -609,7 +643,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-09T02:59:29Z",
       "npmVersion": "0.1.2",
       "icon": "data/icons/github-Johorion-magpie-dongleya-e26fb912.png",
@@ -636,7 +672,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-08T15:29:01Z",
       "npmVersion": "0.2.10",
       "icon": "data/icons/github-Johorion-magpie-PhanthyCode-78d2f9c5.png",
@@ -663,7 +701,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-08T09:41:46Z",
       "npmVersion": "0.4.3",
       "icon": "data/icons/github-Johorion-magpie-ima-free-copilot-d0f7ef0c.png",
@@ -690,7 +730,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-08T08:24:13Z",
       "npmVersion": "0.3.9",
       "icon": "data/icons/github-Johorion-magpie-wps-lingxi-cb8230ca.png",
@@ -717,7 +759,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-08T07:19:06Z",
       "npmVersion": "0.3.4",
       "icon": "data/icons/github-Johorion-magpie-scnet-proxy-9cbba630.png",
@@ -777,7 +821,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-07T09:45:08Z",
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-workbuddy-pro-38bfacf3.png",
@@ -836,7 +882,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-06T14:43:38Z",
       "npmVersion": "0.4.0",
       "icon": "data/icons/github-Johorion-magpie-todesk-ai-f58878a3.png",
@@ -863,7 +911,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-06T11:38:59Z",
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-quark-kbot-4609da0d.png",
@@ -891,7 +941,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-06T01:30:32Z",
       "npmVersion": "0.3.9",
       "icon": "data/icons/github-Johorion-magpie-officeace-f60863b3.png",
@@ -918,7 +970,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-06T01:30:24Z",
       "npmVersion": "0.1.19",
       "icon": "data/icons/github-Johorion-magpie-mCloud-de456e10.png",
@@ -945,7 +999,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-06T01:30:22Z",
       "npmVersion": "0.1.18",
       "icon": "data/icons/github-Johorion-magpie-croli-75e63c51.png",
@@ -970,7 +1026,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-05T06:25:52Z",
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-doubao-work-2475debc.png",
@@ -997,7 +1055,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-05T05:26:40Z",
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-qwenapp-733304e4.png",
@@ -1024,7 +1084,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-05T05:24:19Z",
       "npmVersion": "0.4.1",
       "icon": "data/icons/github-Johorion-magpie-dclaw-d611aeee.png",
@@ -1051,7 +1113,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-05T05:23:06Z",
       "npmVersion": "0.8.1",
       "icon": "data/icons/github-Johorion-magpie-TeleAgent-086fb88c.png",
@@ -1078,7 +1142,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-05T05:21:33Z",
       "npmVersion": "0.1.1",
       "icon": "data/icons/github-Johorion-magpie-cnb-auth-251e3679.png",
@@ -1105,7 +1171,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-05T04:19:20Z",
       "npmVersion": "0.1.16",
       "icon": "data/icons/github-Johorion-magpie-alysis-auth-9fa5b1d5.png",
@@ -1132,7 +1200,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-05T04:19:14Z",
       "npmVersion": "0.1.6",
       "icon": "data/icons/github-Johorion-magpie-opc-auth-c5ce3224.png",
@@ -1159,7 +1229,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-05T04:02:05Z",
       "npmVersion": "0.3.4",
       "icon": "data/icons/github-Johorion-magpie-design-25f3afe7.png",
@@ -1186,7 +1258,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-05T02:11:31Z",
       "npmVersion": "0.1.9",
       "icon": "data/icons/github-Johorion-magpie-accio-auth-1b411da2.png",
@@ -1211,7 +1285,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-05T02:11:28Z",
       "npmVersion": "0.6.2",
       "icon": "data/icons/github-Johorion-magpie-Capy-29a6eefa.png",
@@ -1238,7 +1314,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-05T02:11:25Z",
       "npmVersion": "0.3.2",
       "icon": "data/icons/github-Johorion-magpie-intern-ai-8b8b993f.png",
@@ -1265,7 +1343,9 @@
         "phone": true
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-05T02:11:19Z",
       "npmVersion": "0.4.13",
       "icon": "data/icons/github-Johorion-magpie-trustoken-auth-4d32777c.png",
@@ -1293,7 +1373,9 @@
         "phone": false
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-05T01:38:25Z",
       "npmVersion": "0.3.34",
       "icon": "data/icons/github-Johorion-magpie-codearts-837dcd36.png",
@@ -1320,7 +1402,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-03T03:52:29Z",
       "npmVersion": "0.2.0",
       "icon": "data/icons/github-Johorion-magpie-musework-plus-0ea2d7d4.png",
@@ -1348,7 +1432,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-03T03:52:14Z",
       "npmVersion": "1.0.0",
       "icon": "data/icons/github-Johorion-magpie-magicrew-auth-847d2c00.png",
@@ -1375,7 +1461,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-03T03:51:06Z",
       "npmVersion": "0.8.1",
       "icon": "data/icons/github-Johorion-magpie-cloudbase-61a4943f.png",
@@ -1402,7 +1490,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-03T03:50:36Z",
       "npmVersion": "0.1.5",
       "icon": "data/icons/github-Johorion-magpie-MuseWork-0ea2d7d4.png",
@@ -1429,7 +1519,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-03T03:50:25Z",
       "npmVersion": "0.1.10",
       "icon": "data/icons/github-Johorion-magpie-FreePI-bb90417e.png",
@@ -1456,7 +1548,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-03T03:50:16Z",
       "npmVersion": "0.1.7",
       "icon": "data/icons/github-Johorion-magpie-DuckAI-eedb2e73.png",
@@ -1483,7 +1577,9 @@
         "phone": null
       },
       "stars": 0,
-      "topics": [],
+      "topics": [
+        "magpie-plugin"
+      ],
       "updatedAt": "2026-12-03T03:50:03Z",
       "npmVersion": "0.1.2",
       "icon": "data/icons/github-Johorion-magpie-AgentOne-31f2417c.png",
