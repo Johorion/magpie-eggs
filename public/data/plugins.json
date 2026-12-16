@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T11:59:36.145Z",
+  "generatedAt": "2026-12-16T16:09:38.453Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,37 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-sophteam",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-sophteam",
+      "displayName": "Sophteam",
+      "description": "magpie / OpenCode 供应商插件：用 Cookie 登录 Sophteam（sophteam.sophnet.com），把频道里的 Agent 聊天当成模型调用 —— 发消息、轮询收集 Agent 回复、支持流式。",
+      "summary": "把 Sophteam（sophteam.sophnet.com）网页版频道聊天接成 magpie 供应商：粘贴 Cookie 登录，频道就是模型，发消息后收集 Agent 回复并支持流式返回。",
+      "version": "0.1.7",
+      "npmName": "magpie-sophteam",
+      "providers": [
+        "sophteam"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "magpie",
+        "magpie-plugin",
+        "opencode-plugin"
+      ],
+      "updatedAt": "2026-12-16T16:09:11Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-sophteam-929cc4c1.png",
+      "install": "magpie plugin add github:Johorion/magpie-sophteam"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -56,7 +87,7 @@
         "realname": null,
         "phone": null
       },
-      "stars": 0,
+      "stars": 1,
       "topics": [
         "magpie-plugin"
       ],
