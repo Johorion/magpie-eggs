@@ -3,15 +3,17 @@ import type { Plugin } from "./data";
 
 /**
  * magpie 的深链只接受两种名字：npm 包名，或 github:owner/repo。
- * GitHub 仓库一律用 github:owner/repo —— 走仓库最新代码，npm 落后 / 未发布也能装到最新版；
- * Gitee 仓库只能回退到 npm（且 npmVersion 必须是当前版本），否则直接复制安装命令。
+ * build.mjs 只在 npm 版本 ≥ 仓库版本时才写 npmVersion：这时用 npm 包名，magpie 从 npm
+ * 元数据里读 magpie.icon，弹窗有图标、装的也是最新的 npm 版。
+ * npm 落后 / 未发布时，GitHub 仓库用 github:owner/repo（装仓库最新代码；图标要仓库带
+ * magpie-plugin topic 被 magpie 目录收录后才显示），否则直接复制安装命令。
  */
 export function magpieLinkName(plugin: Plugin | undefined): string {
   if (!plugin) return "";
+  if (plugin.npmVersion && plugin.npmName) return plugin.npmName;
   if (plugin.provider === "github" && plugin.owner && plugin.repo) {
     return `github:${plugin.owner}/${plugin.repo}`;
   }
-  if (plugin.npmVersion && plugin.npmName) return plugin.npmName;
   return "";
 }
 

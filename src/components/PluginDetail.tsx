@@ -218,10 +218,10 @@ function FactCard({
               <p className="text-[11.5px] text-ink-3">需要</p>
               <p className="mt-1 text-[12.5px] leading-relaxed text-ink-2">
                 magpie 本体 + 该服务自己的账号
-                {plugin.provider === "github"
-                  ? "；GitHub 安装：深链在 magpie 里打开详情，点 Install 从仓库装最新版"
-                  : plugin.npmVersion
-                    ? "；已发布到 npm，可直接深链安装"
+                {plugin.npmVersion && plugin.npmName
+                  ? "；已发布到 npm，可直接深链安装"
+                  : plugin.provider === "github"
+                    ? "；GitHub 安装：深链在 magpie 里打开详情，点 Install 从仓库装最新版"
                     : "；未发布到 npm，只能复制命令安装"}
               </p>
             </div>
