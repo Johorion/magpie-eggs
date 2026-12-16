@@ -31,7 +31,7 @@ npm run preview  # 本地预览产物
 
 2. GitHub → 仓库 **Settings → Pages** → Source 选 **GitHub Actions**。
 
-3. 之后每次 push 自动构建发布，地址是 `https://<你的账号>.github.io/magpie-hub/`。
+3. 之后每次 push 自动构建发布，地址是 `https://<你的账号>.github.io/magpie-eggs/`。
 
 如果这台机器连不上 `github.com:443`（只有 `api.github.com` 通），`git push` 会失败，用 `node scripts/push.mjs` 走 API 推送：它把 **git 已跟踪的文件**打成一次提交（未 `git add` 的改动不会被带上），父提交取远端 HEAD，内容没变会自动跳过。
 

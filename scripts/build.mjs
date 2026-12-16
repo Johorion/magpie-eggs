@@ -7,7 +7,7 @@ import { installFor, isPaused, isPluginRepo } from "../shared/filters.mjs";
 import { pickReleaseChannels } from "../shared/releases.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
-const UA = "magpie-hub-build (+https://github.com/Johorion/magpie-eggs)";
+const UA = "magpie-eggs-build (+https://github.com/Johorion/magpie-eggs)";
 const GH_TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || "";;
 const OUT_DIR = path.join(ROOT, "public", "data");
 const ICON_DIR = path.join(OUT_DIR, ".icons-next");

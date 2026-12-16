@@ -1,13 +1,13 @@
 ﻿# ============================================================
-# 一键把 magpie-hub 部署到 GitHub Pages（走 GitHub Actions）
+# 一键把 magpie-eggs 部署到 GitHub Pages（走 GitHub Actions）
 # 用法：
-#   .\deploy.ps1                       # 默认仓库名 magpie-hub、public
+#   .\deploy.ps1                       # 默认仓库名 magpie-eggs、public
 #   .\deploy.ps1 -Repo my-hub          # 自定义仓库名
 #   .\deploy.ps1 -Repo my-hub -Private # 私有仓库（注意：私有仓库 Pages 需 Pro 才免费）
 # 前置：只需在浏览器里完成一次 GitHub 登录授权。
 # ============================================================
 param(
-  [string]$Repo = "magpie-hub",
+  [string]$Repo = "magpie-eggs",
   [switch]$Private
 )
 $ErrorActionPreference = "Stop"

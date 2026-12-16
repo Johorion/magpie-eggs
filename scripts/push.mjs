@@ -16,7 +16,7 @@ const api = async (path, init = {}) => {
       authorization: `Bearer ${token}`,
       accept: "application/vnd.github+json",
       "content-type": "application/json",
-      "user-agent": "magpie-hub-push",
+      "user-agent": "magpie-eggs-push",
       ...(init.headers ?? {})
     }
   });
