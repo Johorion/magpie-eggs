@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:30:33.024Z",
+  "generatedAt": "2026-12-17T00:57:22.367Z",
   "authors": [
     {
       "provider": "github",
@@ -18,7 +18,7 @@
       "displayName": "Sophteam",
       "description": "magpie / OpenCode 供应商插件：把 Sophteam（sophteam.sophnet.com）网页版频道聊天接成模型 —— 浏览器登录（邀请链接）或本机 SophCode 客户端导入，频道即模型，显示背后模型与倍率，含余额/用量额度。",
       "summary": "把 Sophteam（sophteam.sophnet.com）网页版频道聊天接成 magpie 供应商：浏览器登录（带邀请链接）或从本机 SophCode 客户端导入，频道就是模型，显示背后模型与倍率，含余额与用量额度。",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "npmName": "magpie-sophteam",
       "providers": [
         "sophteam"
@@ -35,7 +35,7 @@
         "magpie-plugin",
         "opencode-plugin"
       ],
-      "updatedAt": "2026-12-16T16:09:11Z",
+      "updatedAt": "2026-12-17T00:56:24Z",
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-sophteam-929cc4c1.png",
       "install": "magpie plugin add github:Johorion/magpie-sophteam"
