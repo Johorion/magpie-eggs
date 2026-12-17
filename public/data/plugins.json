@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:57:19.915Z",
+  "generatedAt": "2026-12-17T02:51:00.131Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,35 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-scnet-proxy",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-scnet-proxy",
+      "displayName": "超算互联网（反代）",
+      "description": "超算互联网（SCNet）反代插件：手机号验证码 / 账号密码 / 客户端导入 / API Key 四种登录，照客户端做的登录续期（会话滑动 + 桌面 token 换票 + 账号密码静默重登），额度进度条与每日福利自动领取。",
+      "summary": "超算互联网（SCNet）反代：手机验证码 / 账号密码 / 客户端导入 / API Key 四种登录，照桌面客户端的登录续期（会话滑动、token 换票、密码静默重登），真实免费额度进度条，自动领取每日福利。",
+      "version": "0.4.0",
+      "npmName": "@johorion/magpie-scnet-proxy",
+      "providers": [
+        "scnet-proxy"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "magpie-plugin"
+      ],
+      "updatedAt": "2026-12-17T02:49:34Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-scnet-proxy-9cbba630.png",
+      "install": "magpie plugin add github:Johorion/magpie-scnet-proxy"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -942,35 +971,6 @@
       "npmVersion": "0.3.9",
       "icon": "data/icons/github-Johorion-magpie-wps-lingxi-cb8230ca.png",
       "install": "magpie plugin add github:Johorion/magpie-wps-lingxi"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-scnet-proxy",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-scnet-proxy",
-      "displayName": "magpie-scnet-proxy",
-      "description": "超算互联网（SCNet）反代插件：不依赖桌面客户端，手机验证码 / 账号密码 / API Key 三种登录，额度进度条与每日福利自动领取。",
-      "summary": "超算互联网（SCNet）反代：手机验证码 / 账号密码 / API Key 三种纯网络登录（不需要桌面客户端），真实免费额度进度条，并自动领取客户端活动福利。",
-      "version": "0.3.4",
-      "npmName": "@johorion/magpie-scnet-proxy",
-      "providers": [
-        "scnet-proxy"
-      ],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [
-        "magpie-plugin"
-      ],
-      "updatedAt": "2026-12-08T07:19:06Z",
-      "npmVersion": "0.3.4",
-      "icon": "data/icons/github-Johorion-magpie-scnet-proxy-9cbba630.png",
-      "install": "magpie plugin add github:Johorion/magpie-scnet-proxy"
     },
     {
       "provider": "github",
