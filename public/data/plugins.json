@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:29:53.257Z",
+  "generatedAt": "2026-12-17T06:15:48.869Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,36 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-bohrium",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-bohrium",
+      "displayName": "玻尔·科学空间",
+      "description": "玻尔·科学空间（Bohrium）magpie 插件：Sigma 桌面光子通道 + 模型网关 Key 通道（cpa_ 按量 / cpk_ 套餐），含额度卡片、每日/新手任务、学术写作与邀请奖励。",
+      "summary": "玻尔·科学空间（Bohrium）magpie 插件：Sigma 桌面光子通道 + 模型网关 Key 通道（cpa_ 按量 / cpk_ 套餐），含额度卡片、每日与新手任务、学术写作和邀请奖励。",
+      "version": "0.5.3",
+      "npmName": "magpie-bohrium",
+      "providers": [
+        "bohrium",
+        "bohrium-key"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 2,
+      "topics": [
+        "magpie-plugin"
+      ],
+      "updatedAt": "2026-12-17T06:14:53Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-bohrium-4b9e4cc8.png",
+      "install": "magpie plugin add github:Johorion/magpie-bohrium"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -68,33 +98,6 @@
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-sophteam-929cc4c1.png",
       "install": "magpie plugin add github:Johorion/magpie-sophteam"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-bohrium",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-bohrium",
-      "displayName": "Bohrium 科研助手",
-      "description": "magpie / OpenCode 供应商插件：反代玻尔·科学空间（Bohrium SciX，深势科技）桌面客户端同款的 Sigma LLM 通道——OpenAI 兼容，支持 tools / 多轮 / 流式 / usage，模型目录实时拉取不写死；附额度卡片、每日任务与多账号池。",
-      "summary": "把 玻尔·科学空间（Bohrium SciX / Science Navigator，深势科技 DP Technology） 接进 magpie / OpenCode 的供应商插件。走官方桌面客户端同款的 Sigma LLM 通道（OpenAI 兼容，支持 tools / 多轮 / 流式 / usage），模型目录实时拉取；外加光子 / 套餐 / 邀请进度、每日任务、多账号池——全部走 magpie 标准的 config / auth / provider.models / loader / usage / checkin 钩子。",
-      "version": "0.2.7",
-      "npmName": "magpie-bohrium",
-      "providers": [],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 2,
-      "topics": [
-        "magpie-plugin"
-      ],
-      "updatedAt": "2026-12-16T11:56:56Z",
-      "npmVersion": null,
-      "icon": "data/icons/github-Johorion-magpie-bohrium-4b9e4cc8.png",
-      "install": "magpie plugin add github:Johorion/magpie-bohrium"
     },
     {
       "provider": "github",
