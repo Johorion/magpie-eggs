@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:27:43.688Z",
+  "generatedAt": "2026-12-17T09:43:39.535Z",
   "authors": [
     {
       "provider": "github",
@@ -18,7 +18,7 @@
       "displayName": "玻尔·科学空间",
       "description": "玻尔·科学空间（Bohrium）magpie 插件：Sigma 桌面光子通道 + 模型网关 Key 通道（cpa_ 按量 / cpk_ 套餐），含额度卡片、每日/新手任务、学术写作与邀请奖励。",
       "summary": "玻尔·科学空间（Bohrium）magpie 插件：Sigma 桌面光子通道 + 模型网关 Key 通道（cpa_ 按量 / cpk_ 套餐），含额度卡片、每日与新手任务、学术写作和邀请奖励。",
-      "version": "0.5.5",
+      "version": "0.5.6",
       "npmName": "magpie-bohrium",
       "providers": [
         "bohrium",
@@ -34,7 +34,7 @@
       "topics": [
         "magpie-plugin"
       ],
-      "updatedAt": "2026-12-17T09:24:49Z",
+      "updatedAt": "2026-12-17T09:42:00Z",
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-bohrium-4b9e4cc8.png",
       "install": "magpie plugin add github:Johorion/magpie-bohrium"
