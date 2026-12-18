@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:05:35.084Z",
+  "generatedAt": "2026-12-18T01:24:36.513Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,38 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-raccoon",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-raccoon",
+      "displayName": "商汤小浣熊",
+      "description": "magpie / OpenCode 供应商插件：把商汤小浣熊（xiaohuanxiong.com）接成模型供应商 —— 官方客户端同款身份指纹与登录续期、每日积分自动领取、动态模型目录/倍率、额度看板、Cliproxy 出口。",
+      "summary": "把商汤小浣熊（xiaohuanxiong.com）接成 magpie 供应商：官方客户端 1.3.3 同款请求头与登录续期、每日积分自动领取（headless 浏览器过验证码）、动态模型目录与倍率、积分/额度看板、Cliproxy 出口。",
+      "version": "0.2.27",
+      "npmName": "magpie-raccoon",
+      "providers": [
+        "raccoon"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "magpie",
+        "magpie-plugin",
+        "opencode-plugin",
+        "raccoon"
+      ],
+      "updatedAt": "2026-12-18T01:23:48Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-raccoon-0635f391.png",
+      "install": "magpie plugin add github:Johorion/magpie-raccoon"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
