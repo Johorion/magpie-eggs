@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T06:09:55.354Z",
+  "generatedAt": "2026-12-20T06:49:36.148Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,35 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-nuwax",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-nuwax",
+      "displayName": "女娲 Nuwax",
+      "description": "女娲 Nuwax 的 magpie 供应商：纯 HTTP 接入 nuwax.com，支持浏览器登录、ticket 导入、智能体对话、额度查询与提示词工具调用桥接。",
+      "summary": "女娲 Nuwax（nuwax.com）的 magpie 渠道插件。纯 HTTP 接入，不启动桌面端进程；浏览器登录或 ticket 导入，支持智能体对话与额度查询。",
+      "version": "0.1.4",
+      "npmName": "@johorion/magpie-nuwax",
+      "providers": [
+        "nuwax"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 1,
+      "topics": [
+        "magpie-plugin"
+      ],
+      "updatedAt": "2026-12-20T06:42:41Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-nuwax-3020ef91.png",
+      "install": "magpie plugin add github:Johorion/magpie-nuwax"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -217,35 +246,6 @@
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-sophteam-929cc4c1.png",
       "install": "magpie plugin add github:Johorion/magpie-sophteam"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-nuwax",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-nuwax",
-      "displayName": "女娲 Nuwax",
-      "description": "Magpie provider for Nuwax over pure HTTP: browser sign-in, ticket import, agent chat and credit usage.",
-      "summary": "女娲 Nuwax（nuwax.com）的 magpie 渠道插件。纯 HTTP 接入，不启动桌面端进程；浏览器登录或 ticket 导入，支持智能体对话与额度查询。",
-      "version": "0.1.1",
-      "npmName": "@johorion/magpie-nuwax",
-      "providers": [
-        "nuwax"
-      ],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 1,
-      "topics": [
-        "magpie-plugin"
-      ],
-      "updatedAt": "2026-12-16T08:45:50Z",
-      "npmVersion": "0.1.1",
-      "icon": "data/icons/github-Johorion-magpie-nuwax-3020ef91.png",
-      "install": "magpie plugin add github:Johorion/magpie-nuwax"
     },
     {
       "provider": "github",
