@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:03:11.209Z",
+  "generatedAt": "2026-12-20T04:49:14.068Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,37 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-workbuddy",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-workbuddy",
+      "displayName": "WorkBuddy 双端",
+      "description": "WorkBuddy 国内版 + 国际版一个包两个供应商 for Magpie：与客户端版本对齐、登录续期、设备身份、节流与隐藏型号。",
+      "summary": "一个包两个供应商：WorkBuddy 国内版与国际版各一个 provider。浏览器 / 桌面 / API Key 登录，模型目录随账号更新，含隐藏型号、登录续期、设备身份与请求节流。",
+      "version": "0.3.12",
+      "npmName": "@johorion/magpie-workbuddy",
+      "providers": [
+        "workbuddy",
+        "workbuddy-ai"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "magpie-plugin",
+        "opencode-plugin"
+      ],
+      "updatedAt": "2026-12-20T04:47:51Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-workbuddy-61c3c881.png",
+      "install": "magpie plugin add github:Johorion/magpie-workbuddy"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -589,37 +620,6 @@
       "npmVersion": "0.5.7",
       "icon": "data/icons/github-Johorion-magpie-loomy-auth-856b3b3b.png",
       "install": "magpie plugin add github:Johorion/magpie-loomy-auth"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-workbuddy",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-workbuddy",
-      "displayName": "WorkBuddy 双端",
-      "description": "WorkBuddy 国内版 + 国际版一个包两个供应商 for Magpie：与客户端版本对齐、登录续期、设备身份、节流与隐藏型号。",
-      "summary": "一个包两个供应商：WorkBuddy 国内版与国际版各一个 provider。浏览器 / 桌面 / API Key 登录，模型目录随账号更新，含隐藏型号、登录续期、设备身份与请求节流。",
-      "version": "0.3.6",
-      "npmName": "@johorion/magpie-workbuddy",
-      "providers": [
-        "workbuddy",
-        "workbuddy-ai"
-      ],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [
-        "magpie-plugin",
-        "opencode-plugin"
-      ],
-      "updatedAt": "2026-12-15T02:30:23Z",
-      "npmVersion": "0.3.6",
-      "icon": "data/icons/github-Johorion-magpie-workbuddy-61c3c881.png",
-      "install": "magpie plugin add github:Johorion/magpie-workbuddy"
     },
     {
       "provider": "github",
