@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:49:14.068Z",
+  "generatedAt": "2026-12-20T05:12:36.182Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,36 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-officeace",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-officeace",
+      "displayName": "华为云 HUAWEI",
+      "description": "Huawei Cloud for magpie: OfficeAce (果办) and CodeArts (码道) in one package — OAuth sign-in, live models, credit windows, daily check-in, and safe-by-default options.",
+      "summary": "非官方：一个包接华为云两个 provider —— 果办 OfficeAce（可计费模型、实时倍率、积分、每日签到）与码道 CodeArts（编码模型、每日签到、最新/首选账号自动邀请）。",
+      "version": "0.3.10",
+      "npmName": "magpie-officeace",
+      "providers": [
+        "officeace",
+        "codearts"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "magpie-plugin"
+      ],
+      "updatedAt": "2026-12-20T04:58:12Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-officeace-f60863b3.png",
+      "install": "magpie plugin add github:Johorion/magpie-officeace"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -1155,36 +1185,6 @@
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-quark-kbot-4609da0d.png",
       "install": "magpie plugin add github:Johorion/magpie-quark-kbot"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-officeace",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-officeace",
-      "displayName": "华为云 HUAWEI",
-      "description": "华为云在 magpie 里占两个 provider，一个包全给：果办 OfficeAce 与码道 CodeArts。OAuth 登录，模型目录实时，积分窗口上卡片，每日签到自动跑，CodeArts 那边还会按最新 / 首选账号自动邀请。非官方。",
-      "summary": "非官方：一个包接华为云两个 provider —— 果办 OfficeAce（可计费模型、实时倍率、积分、每日签到）与码道 CodeArts（编码模型、每日签到、最新/首选账号自动邀请）。",
-      "version": "0.3.9",
-      "npmName": "magpie-officeace",
-      "providers": [
-        "officeace",
-        "codearts"
-      ],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [
-        "magpie-plugin"
-      ],
-      "updatedAt": "2026-12-06T01:30:32Z",
-      "npmVersion": "0.3.9",
-      "icon": "data/icons/github-Johorion-magpie-officeace-f60863b3.png",
-      "install": "magpie plugin add github:Johorion/magpie-officeace"
     },
     {
       "provider": "github",
