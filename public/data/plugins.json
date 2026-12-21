@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:27:32.194Z",
+  "generatedAt": "2026-12-21T15:05:58.096Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,35 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-design",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-design",
+      "displayName": "堆友Agent",
+      "description": "magpie provider plugin for 堆友Agent (D.DESIGN) — browser cookie login, OpenAI-compatible agent chat with tools and SSE, image/video generation, points quota and daily check-in.",
+      "summary": "堆友Agent（D.DESIGN）接入 magpie：浏览器登录、静态与账号模型目录、OpenAI 兼容流式聊天（兼容 DSH 工具 JSON Schema 并补齐 finish_reason）、图片/视频生成、堆豆额度与每日签到。",
+      "version": "0.3.9",
+      "npmName": "magpie-design",
+      "providers": [
+        "ddesign"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "magpie-plugin"
+      ],
+      "updatedAt": "2026-12-21T15:00:47Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-design-25f3afe7.png",
+      "install": "magpie plugin add github:Johorion/magpie-design"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -625,35 +654,6 @@
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-tdocs-2c4eef95.png",
       "install": "magpie plugin add github:Johorion/magpie-tdocs"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-design",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-design",
-      "displayName": "堆友Agent",
-      "description": "magpie provider plugin for 堆友 D.DESIGN — browser cookie login, OpenAI-compatible agent chat.",
-      "summary": "magpie-design — 堆友 D.DESIGN 的模型接入 magpie / OpenCode：浏览器登录（扫码），62 个模型，图像与视频生成。",
-      "version": "0.3.7",
-      "npmName": "magpie-design",
-      "providers": [
-        "ddesign"
-      ],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [
-        "magpie-plugin"
-      ],
-      "updatedAt": "2026-12-16T08:41:52Z",
-      "npmVersion": null,
-      "icon": "data/icons/github-Johorion-magpie-design-25f3afe7.png",
-      "install": "magpie plugin add github:Johorion/magpie-design"
     },
     {
       "provider": "github",
