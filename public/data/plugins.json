@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:05:58.096Z",
+  "generatedAt": "2026-12-21T19:29:44.358Z",
   "authors": [
     {
       "provider": "github",
@@ -64,7 +64,8 @@
         "comate",
         "magpie",
         "magpie-plugin",
-        "opencode-plugin"
+        "opencode-plugin",
+        "wenxin"
       ],
       "updatedAt": "2026-12-21T11:26:39Z",
       "npmVersion": null,
