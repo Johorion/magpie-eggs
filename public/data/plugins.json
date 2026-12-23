@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:16:09.751Z",
+  "generatedAt": "2026-12-23T03:25:28.205Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,35 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-mCloud",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-mCloud",
+      "displayName": "移动云盘灵犀",
+      "description": "magpie provider for 中国移动云盘「灵犀」AI：一条 Basic 令牌即可用，流式对话、视觉与文档、文生图、工具调用（提示词约定 + 标准 tool_calls）。",
+      "summary": "把中国移动云盘「灵犀」接进 magpie：浏览器登录后即可对话、调用工具、发送图片和文档。",
+      "version": "0.1.26",
+      "npmName": "@johorion/magpie-mcloud",
+      "providers": [
+        "mcloud"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "magpie-plugin"
+      ],
+      "updatedAt": "2026-12-23T03:19:38Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-mCloud-de456e10.png",
+      "install": "magpie plugin add github:Johorion/magpie-mCloud"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -512,35 +541,6 @@
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-FreePI-bb90417e.png",
       "install": "magpie plugin add github:Johorion/magpie-FreePI"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-mCloud",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-mCloud",
-      "displayName": "移动云盘灵犀",
-      "description": "magpie provider for 中国移动云盘「灵犀」AI：一条 Basic 令牌即可用，流式对话、视觉与文档、文生图、工具调用（提示词约定 + 标准 tool_calls）。",
-      "summary": "把中国移动云盘「灵犀」接进 magpie：浏览器登录后即可对话、调用工具、发送图片和文档。",
-      "version": "0.1.25",
-      "npmName": "@johorion/magpie-mcloud",
-      "providers": [
-        "mcloud"
-      ],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [
-        "magpie-plugin"
-      ],
-      "updatedAt": "2026-12-16T08:43:38Z",
-      "npmVersion": null,
-      "icon": "data/icons/github-Johorion-magpie-mCloud-de456e10.png",
-      "install": "magpie plugin add github:Johorion/magpie-mCloud"
     },
     {
       "provider": "github",
