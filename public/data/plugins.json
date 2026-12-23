@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T03:25:28.205Z",
+  "generatedAt": "2026-12-23T07:19:09.259Z",
   "authors": [
     {
       "provider": "github",
@@ -33,7 +33,7 @@
       "topics": [
         "magpie-plugin"
       ],
-      "updatedAt": "2026-12-23T03:19:38Z",
+      "updatedAt": "2026-12-23T03:28:10Z",
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-mCloud-de456e10.png",
       "install": "magpie plugin add github:Johorion/magpie-mCloud"
