@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:31:07.694Z",
+  "generatedAt": "2026-12-25T04:42:25.381Z",
   "authors": [
     {
       "provider": "github",
@@ -18,7 +18,7 @@
       "displayName": "腾讯 Marvis TENCENT",
       "description": "腾讯 Marvis（应用宝 AI 助手）的 magpie / OpenCode 供应商插件 Plus 版：DeepSeek V4.1 Flash 1214、HY4-Flash、Qwen 3.8 27B；保留 QQ / 微信登录、从本机导入与粘贴回调地址五种本地登录方式，支持 Windows 本机签票与 NAS / Linux 远程 uskey 签票、自适应并发与 4100404 风控冷却。",
       "summary": "腾讯 Marvis 供应商插件 Plus 版：DeepSeek V4.1 Flash 1214、HY4-Flash、Qwen 3.8 27B；保留 QQ / 微信登录、从本机导入、粘贴回调地址等五种登录方式，支持 Windows 本机签票与 NAS / Linux 远程 uskey 签票，带自适应并发与 4100404 风控冷却。",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "npmName": "magpie-marvis-plus",
       "providers": [
         "marvis"
@@ -33,7 +33,7 @@
       "topics": [
         "magpie-plugin"
       ],
-      "updatedAt": "2026-12-25T04:28:36Z",
+      "updatedAt": "2026-12-25T04:41:55Z",
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-marvis-plus-03e75ad6.png",
       "install": "magpie plugin add github:Johorion/magpie-marvis-plus"
