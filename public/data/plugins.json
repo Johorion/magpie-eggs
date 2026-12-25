@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-25T07:17:49.720Z",
+  "generatedAt": "2026-12-25T12:41:20.221Z",
   "authors": [
     {
       "provider": "github",
       "owner": "Johorion",
-      "avatar": null
+      "avatar": "data/authors/github-Johorion.png"
     }
   ],
   "magpie": null,
@@ -804,10 +804,10 @@
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-qwenapp",
       "displayName": "千问 QwenApp",
-      "description": "",
+      "description": "千问（QwenApp）在 Magpie 里的供应商：手机短信登录（Beta），或从 Windows 本机导入登录态；请求带签名，模型目录动态拉取，流式是真正的增量 SSE。",
       "summary": "导入本机千问客户端登录态即可用；模型目录动态、聊天带签名、流式按增量返回。",
-      "version": null,
-      "npmName": null,
+      "version": "0.2.0-beta.3",
+      "npmName": "@johorion/magpie-qwenapp",
       "providers": [
         "qwenapp"
       ],
@@ -823,7 +823,7 @@
       ],
       "updatedAt": "2026-12-25T06:30:08Z",
       "npmVersion": null,
-      "icon": null,
+      "icon": "data/icons/github-Johorion-magpie-qwenapp-733304e4.png",
       "install": "magpie plugin add github:Johorion/magpie-qwenapp"
     },
     {
@@ -1037,10 +1037,12 @@
       "repoUrl": "https://github.com/Johorion/magpie-musework-plus",
       "displayName": "MuseWork Plus",
       "description": "MuseWork 模型在 Magpie 里的另一份实现：函数调用由客户端执行，回复流式返回（含推理），图片可以发进去，积分额度与每日签到也接上了。",
-      "summary": "MuseWork 接进 Magpie 的这条路，走的是客户端函数调用：文本与推理都是流式，图片能发，模型目录、积分额度、每日签到都在。代码从 Johorion/magpie-MuseWork 改出来，仍是 MIT。",
+      "summary": "MuseWork 的模型，函数调用在客户端执行，文本与推理流式返回，支持图片输入，另有模型目录、积分额度与每日签到。",
       "version": "0.2.0",
       "npmName": "magpie-musework-plus",
-      "providers": [],
+      "providers": [
+        "musework"
+      ],
       "paused": false,
       "requirements": {
         "card": null,
