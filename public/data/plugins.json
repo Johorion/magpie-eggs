@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T06:36:17.657Z",
+  "generatedAt": "2026-12-26T07:26:25.283Z",
   "authors": [
     {
       "provider": "github",
@@ -39,9 +39,9 @@
         "trae-ai",
         "trae-cn"
       ],
-      "updatedAt": "2026-12-26T06:35:46Z",
+      "updatedAt": "2026-12-26T07:25:52Z",
       "npmVersion": null,
-      "icon": null,
+      "icon": "data/icons/github-Johorion-magpie-trae-auth-0eed8c12.png",
       "install": "magpie plugin add github:Johorion/magpie-trae-auth"
     },
     {
