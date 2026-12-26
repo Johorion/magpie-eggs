@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:07:11.194Z",
+  "generatedAt": "2026-12-26T14:00:40.159Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,35 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-qwenapp",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-qwenapp",
+      "displayName": "千问 QwenApp",
+      "description": "千问（QwenApp）在 Magpie 里的供应商：手机短信登录（Beta），或从 Windows 本机导入登录态；请求带签名，模型目录动态拉取，流式是真正的增量 SSE，并读取真实额度与积分余量。",
+      "summary": "导入本机千问客户端登录态即可用；模型目录动态、聊天带签名、流式按增量返回，并显示真实额度与积分余量。",
+      "version": "0.2.0-beta.4",
+      "npmName": "@johorion/magpie-qwenapp",
+      "providers": [
+        "qwenapp"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "magpie-plugin"
+      ],
+      "updatedAt": "2026-12-26T13:54:21Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-qwenapp-733304e4.png",
+      "install": "magpie plugin add github:Johorion/magpie-qwenapp"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -831,35 +860,6 @@
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-scnet-proxy-9cbba630.png",
       "install": "magpie plugin add github:Johorion/magpie-scnet-proxy"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-qwenapp",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-qwenapp",
-      "displayName": "千问 QwenApp",
-      "description": "千问（QwenApp）在 Magpie 里的供应商：手机短信登录（Beta），或从 Windows 本机导入登录态；请求带签名，模型目录动态拉取，流式是真正的增量 SSE。",
-      "summary": "导入本机千问客户端登录态即可用；模型目录动态、聊天带签名、流式按增量返回。",
-      "version": "0.2.0-beta.3",
-      "npmName": "@johorion/magpie-qwenapp",
-      "providers": [
-        "qwenapp"
-      ],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [
-        "magpie-plugin"
-      ],
-      "updatedAt": "2026-12-25T06:30:08Z",
-      "npmVersion": null,
-      "icon": "data/icons/github-Johorion-magpie-qwenapp-733304e4.png",
-      "install": "magpie plugin add github:Johorion/magpie-qwenapp"
     },
     {
       "provider": "github",
