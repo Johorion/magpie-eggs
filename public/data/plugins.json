@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T02:53:26.086Z",
+  "generatedAt": "2026-12-27T04:24:45.350Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,33 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-musicbuddy",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-musicbuddy",
+      "displayName": "MusicBuddy",
+      "description": "Magpie provider for MusicBuddy (Tencent Music) over pure HTTP: browser sign-in, AG-UI SSE chat with prompt tool bridge, canonical model catalog and credit usage.",
+      "summary": "MusicBuddy（腾讯音乐人 AI 音乐创作平台）的 magpie provider 插件。",
+      "version": "0.4.0",
+      "npmName": "@johorion/magpie-musicbuddy",
+      "providers": [],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "magpie-plugin"
+      ],
+      "updatedAt": "2026-12-27T04:21:31Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-musicbuddy-1a929f5a.png",
+      "install": "magpie plugin add github:Johorion/magpie-musicbuddy"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -715,33 +742,6 @@
       "npmVersion": "1.1.1",
       "icon": "data/icons/github-Johorion-magpie-Jet-Hub-8fdea5ea.png",
       "install": "magpie plugin add github:Johorion/magpie-Jet-Hub"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-musicbuddy",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-musicbuddy",
-      "displayName": "MusicBuddy",
-      "description": "Magpie provider for MusicBuddy (Tencent Music) over pure HTTP: browser sign-in, AG-UI SSE chat, model catalog and credit usage.",
-      "summary": "MusicBuddy（腾讯音乐人 AI 音乐创作平台）的 magpie provider 插件。",
-      "version": "0.3.12",
-      "npmName": "@johorion/magpie-musicbuddy",
-      "providers": [],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [
-        "magpie-plugin"
-      ],
-      "updatedAt": "2026-12-25T06:30:17Z",
-      "npmVersion": null,
-      "icon": "data/icons/github-Johorion-magpie-musicbuddy-1a929f5a.png",
-      "install": "magpie plugin add github:Johorion/magpie-musicbuddy"
     },
     {
       "provider": "github",
