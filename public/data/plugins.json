@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T20:59:57.786Z",
+  "generatedAt": "2026-12-28T00:47:16.228Z",
   "authors": [
     {
       "provider": "github",
@@ -347,10 +347,10 @@
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-croli",
       "displayName": "Croli 免费模型 Croli Free Models",
-      "description": "",
+      "description": "Croli 网关在 magpie 里就是一个原生供应商：API Key 直接透传，免费池要的设备签名由插件按网关规范逐请求重算（本机 Croli 客户端注册的设备私钥，不落盘），官方客户端的提示词一条都不注入。",
       "summary": "Croli 供应商：免费模型走设备签名，登录态自动续期；积分、每日签到、邀请链接都在。本机登录过 Croli 客户端后即可直接调用模型。",
-      "version": null,
-      "npmName": null,
+      "version": "0.1.18",
+      "npmName": "@johorion/magpie-croli",
       "providers": [
         "croli"
       ],
@@ -365,8 +365,8 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:34:17Z",
-      "npmVersion": null,
-      "icon": null,
+      "npmVersion": "0.1.18",
+      "icon": "data/icons/github-Johorion-magpie-croli-75e63c51.png",
       "install": "magpie plugin add github:Johorion/magpie-croli"
     },
     {
@@ -433,12 +433,14 @@
       "repo": "magpie-astudio-full",
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-astudio-full",
-      "displayName": "magpie-astudio-full",
+      "displayName": "AStudio",
       "description": "AStudio (iFLYTEK Astron Studio) sign-in as an OpenCode/magpie provider: browser/desktop sign-in, one account-pool slot per account, live model catalog over the Responses model gateway. 风控严：请求必须与官方桌面端对齐（clientVersion / studioVersion / clientType / X-Client-Type / 官方 UA），未对齐易触发 401/403/429。",
-      "summary": "把 AStudio（科大讯飞 Astron Studio） 的账号额度接入 magpie 与 OpenCode：浏览器登录或复用桌面端登录态，直连云端模型网关（OpenAI Responses 协议），agent 以 astudio/<model> 使用它的模型；支持每日登录积分自动签到、积分余额与到期时间显示，每个账号各占账号池一格。",
+      "summary": "AStudio（讯飞星辰）供应商：网页/桌面端登录，走 Responses 网关的实时模型目录。风控严：请求必须与官方桌面端对齐（clientVersion / studioVersion / clientType / 官方 UA），否则易被 401/403/429。",
       "version": "0.3.0",
       "npmName": "magpie-astudio-full",
-      "providers": [],
+      "providers": [
+        "astudio"
+      ],
       "paused": true,
       "pausedLabel": "风控严",
       "pausedNote": "风控严：请求需与官方桌面端对齐（clientVersion / studioVersion / clientType / 官方 UA），未对齐易 401/403/429",
@@ -552,7 +554,9 @@
       "summary": "MuseWork：把 MuseWork（Muse AI 的 AI 工作伙伴）接进 magpie。",
       "version": "0.1.11",
       "npmName": "@johorion/magpie-musework",
-      "providers": [],
+      "providers": [
+        "musework"
+      ],
       "paused": false,
       "requirements": {
         "card": null,
@@ -630,10 +634,12 @@
       "repoUrl": "https://github.com/Johorion/magpie-deveco",
       "displayName": "华为 DevEco Code",
       "description": "华为 DevEco Code（CodeGenie）的 magpie 供应商：华为账号浏览器登录或 JWT 导入，动态模型目录、DevEco 网关协议兼容修正、纯文本模型收图自动转视觉、积分与额度显示。",
-      "summary": "把华为 DevEco Code（CodeGenie） 的订阅与内置模型（GLM-5.3、DeepSeek-V4.1-Flash-1017 等）接进 magpie，provider id 为 deveco。不需要本机安装或运行 DevEco Code CLI。",
+      "summary": "把华为 DevEco Code（CodeGenie）接进 magpie：华为账号浏览器登录或粘贴 JWT，模型目录实时拉取，DevEco 网关协议修正、纯文本模型收图自动转视觉、积分与额度显示。",
       "version": "0.1.0",
       "npmName": "@johorion/magpie-deveco",
-      "providers": [],
+      "providers": [
+        "deveco"
+      ],
       "paused": false,
       "requirements": {
         "card": null,
@@ -656,10 +662,10 @@
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-wps-lingxi",
       "displayName": "WPS 灵犀",
-      "description": "WPS 灵犀（Lingxi Claw）的 magpie 供应商插件：桌面端 agent-runtime 主通路、OpenAI 兼容模型、每日签到与智点额度",
+      "description": "Magpie provider plugin for WPS Lingxi (WPS 灵犀 / Lingxi Claw): native Agent Runtime with structured tool calls, daily check-in, usage balance query, and OpenAI-compatible reverse proxy",
       "summary": "登录 WPS 灵犀并提供 OpenAI 兼容模型，支持 Responses 输入转换、按会话隔离、PermissionDenied 纯文本回退，以及每日签到和智点查询。",
-      "version": null,
-      "npmName": null,
+      "version": "0.3.9",
+      "npmName": "@johorion/magpie-wps-lingxi",
       "providers": [
         "wps-lingxi"
       ],
@@ -674,8 +680,8 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:30:31Z",
-      "npmVersion": null,
-      "icon": null,
+      "npmVersion": "0.3.9",
+      "icon": "data/icons/github-Johorion-magpie-wps-lingxi-cb8230ca.png",
       "install": "magpie plugin add github:Johorion/magpie-wps-lingxi"
     },
     {
@@ -685,10 +691,10 @@
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-qwenwork-affiliate",
       "displayName": "千问办公 QwenWork",
-      "description": "",
+      "description": "千问办公的独立供应商，国内版与国际版各一个：本机已有账号可以直接复用，签到自动跑，签到本身就能领个人基础版与 500 月度积分；桌面客户端不用装。",
       "summary": "千问办公国内版与国际版各一个独立供应商；国内版能复用本机已有账号，签到自动完成。",
-      "version": null,
-      "npmName": null,
+      "version": "0.6.2",
+      "npmName": "magpie-qwenwork-affiliate",
       "providers": [
         "qwenwork-affiliate",
         "qwenwork-intl"
@@ -704,8 +710,8 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:30:30Z",
-      "npmVersion": null,
-      "icon": null,
+      "npmVersion": "0.6.2",
+      "icon": "data/icons/github-Johorion-magpie-qwenwork-affiliate-c2540c14.png",
       "install": "magpie plugin add github:Johorion/magpie-qwenwork-affiliate"
     },
     {
@@ -745,9 +751,9 @@
       "repo": "magpie-Jet-Hub",
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-Jet-Hub",
-      "displayName": "magpie-Jet-Hub",
+      "displayName": "Jet Hub",
       "description": "把 deepseek-harness-codearts 的路由中枢原样跑在 magpie 里：内嵌 cordis 容器、32 家 provider、账号池与静默续期、积分选号、本地 OpenAI 兼容网关，凭据直接共用 DSH 的 .credentials.yaml，不依赖 DSH 进程。本次已接入 QuWork、Today 两家新渠道。",
-      "summary": "把 deepseek-harness-codearts 的路由中枢原样装进 magpie：内嵌 cordis 容器运行本体，复用其账号池、静默续期、积分选号与本地 OpenAI 兼容网关，凭据直接共用 DSH 的 .credentials.yaml，不依赖 DSH 进程。",
+      "summary": "把 deepseek-harness-codearts 的路由中枢原样装进 magpie：内嵌 cordis 容器运行本体，复用账号池、静默续期、积分选号与本地 OpenAI 兼容网关，凭据直接共用 DSH 的 .credentials.yaml，不依赖 DSH 进程。已接入 QuWork、Today。",
       "version": "1.1.1",
       "npmName": "@johorion/magpie-jet-hub",
       "providers": [],
@@ -920,10 +926,10 @@
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-DuckAI",
       "displayName": "Duck.ai",
-      "description": "",
+      "description": "magpie-DuckAI：把 duck.ai 的匿名对话通道接进 magpie —— 6 个免登录模型、免账号、免 API key。",
       "summary": "magpie-DuckAI：把 duck.ai 的匿名对话通道接进 magpie —— 6 个免登录对话模型，外加一个文生图模型（duckai/gpt-image-2-5），免账号、免 API key。",
-      "version": null,
-      "npmName": null,
+      "version": "0.1.7",
+      "npmName": "@johorion/magpie-duckai",
       "providers": [
         "duckai"
       ],
@@ -938,8 +944,8 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:29:54Z",
-      "npmVersion": null,
-      "icon": null,
+      "npmVersion": "0.1.7",
+      "icon": "data/icons/github-Johorion-magpie-DuckAI-eedb2e73.png",
       "install": "magpie plugin add github:Johorion/magpie-DuckAI"
     },
     {
@@ -1007,10 +1013,13 @@
       "repoUrl": "https://github.com/Johorion/magpie-officeace",
       "displayName": "华为云 HUAWEI",
       "description": "Huawei Cloud for magpie: OfficeAce (果办) and CodeArts (码道) in one package — OAuth sign-in, live models, credit windows, daily check-in, and safe-by-default options.",
-      "summary": "[](CHANGELOG.md) [](#通道) [](#模型目录) [](LICENSE)",
+      "summary": "非官方：一个包接华为云两个 provider —— 果办 OfficeAce（可计费模型、实时倍率、积分、每日签到）与码道 CodeArts（编码模型、每日签到、最新/首选账号自动邀请）。",
       "version": "0.3.10",
       "npmName": "magpie-officeace",
-      "providers": [],
+      "providers": [
+        "officeace",
+        "codearts"
+      ],
       "paused": false,
       "requirements": {
         "card": null,
@@ -1215,10 +1224,12 @@
       "repoUrl": "https://github.com/Johorion/magpie-trustoken-auth",
       "displayName": "爱派 AiPy",
       "description": "爱派 AiPy 的账号体系接进 magpie：手机号验证码登录，模型列表按账号实时拉（DeepSeek / Qwen / GLM / 豆包 / Kimi / 混元 / MiMo 共 13 个），灵石余额上卡片，签到与每日任务自动领。",
-      "summary": "一个 key 用 13 个模型：DeepSeek / Qwen / GLM / 豆包 / Kimi / 混元 / MiMo，外加每天 100 灵石签到和 50+150 灵石每日任务。",
+      "summary": "用手机号验证码登录 爱派 AiPy，自动签到、领每日任务灵石、滚动邀请码，模型目录按账号实时拉取。",
       "version": "0.4.13",
       "npmName": "@johorion/magpie-trustoken-auth",
-      "providers": [],
+      "providers": [
+        "trustoken"
+      ],
       "paused": false,
       "requirements": {
         "card": null,
@@ -1241,10 +1252,10 @@
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-codearts",
       "displayName": "CodeArts（码道）",
-      "description": "华为云 CodeArts(码道)/OfficeAce 的 magpie 插件：把出站 UA 换成扩展自己的，绕开华为 WAF 对 magpie UA 的 403",
+      "description": "华为云在 magpie / OpenCode 里的双 provider 包：码道 CodeArts 与 AgentArts（OfficeAce）各自独立登录，实时模型目录、倍率与积分、每日签到一并接管；出站请求统一使用插件 UA 以通过华为云 WAF。",
       "summary": "华为云在 magpie / OpenCode 里的双 provider 包：码道 CodeArts 与 AgentArts（OfficeAce）各自独立登录，实时模型目录、倍率与积分、每日签到一并接管；出站请求统一使用插件 UA 以通过华为云 WAF。",
-      "version": null,
-      "npmName": null,
+      "version": "0.3.34",
+      "npmName": "magpie-codearts",
       "providers": [
         "codearts",
         "officeace"
@@ -1260,7 +1271,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:23:52Z",
-      "npmVersion": null,
+      "npmVersion": "0.3.34",
       "icon": "data/icons/github-Johorion-magpie-codearts-837dcd36.png",
       "install": "magpie plugin add github:Johorion/magpie-codearts"
     },
@@ -1272,10 +1283,12 @@
       "repoUrl": "https://github.com/Johorion/magpie-mCloud",
       "displayName": "移动云盘灵犀",
       "description": "magpie provider for 中国移动云盘「灵犀」AI：一条 Basic 令牌即可用，流式对话、视觉与文档、文生图、工具调用（提示词约定 + 标准 tool_calls）。",
-      "summary": "magpie provider for 中国移动云盘「灵犀」AI：一条 Basic 令牌即可用，流式对话、视觉与文档、文生图、工具调用（提示词约定 + 标准 tool_calls）。",
+      "summary": "把中国移动云盘「灵犀」接进 magpie：浏览器登录后即可对话、调用工具、发送图片和文档。",
       "version": "0.1.26",
       "npmName": "@johorion/magpie-mcloud",
-      "providers": [],
+      "providers": [
+        "mcloud"
+      ],
       "paused": false,
       "requirements": {
         "card": null,
@@ -1298,10 +1311,10 @@
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-nuwax",
       "displayName": "女娲 Nuwax",
-      "description": "女娲 Nuwax 的 magpie 供应商：纯 HTTP 接入 nuwax.com，支持浏览器登录、ticket 导入、智能体对话与额度查询。",
+      "description": "女娲 Nuwax 的 magpie 供应商：纯 HTTP 接入 nuwax.com，支持浏览器登录、ticket 导入、智能体对话、额度查询与提示词工具调用桥接。",
       "summary": "女娲 Nuwax（nuwax.com）的 magpie 渠道插件。纯 HTTP 接入，不启动桌面端进程；浏览器登录或 ticket 导入，支持智能体对话与额度查询。",
-      "version": null,
-      "npmName": null,
+      "version": "0.1.4",
+      "npmName": "@johorion/magpie-nuwax",
       "providers": [
         "nuwax"
       ],
@@ -1317,7 +1330,7 @@
       ],
       "updatedAt": "2026-12-20T06:42:41Z",
       "npmVersion": null,
-      "icon": "data/icons/github-Johorion-magpie-nuwax-1745c990.png",
+      "icon": "data/icons/github-Johorion-magpie-nuwax-3020ef91.png",
       "install": "magpie plugin add github:Johorion/magpie-nuwax"
     },
     {
@@ -1384,11 +1397,11 @@
       "repo": "magpie-FreePI",
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-FreePI",
-      "displayName": "magpie-FreePI",
-      "description": "",
+      "displayName": "free-pi",
+      "description": "magpie-FreePI：把 free-pi（freepi.ai）的免费模型池接进 magpie：自动看广告保活、流式透传、不再需要 Python 反代。",
       "summary": "magpie-FreePI：把 free-pi（freepi.ai）的免费模型池接进 magpie，自动看广告保活，不再需要 Python 反代。",
-      "version": null,
-      "npmName": null,
+      "version": "0.1.11",
+      "npmName": "@johorion/magpie-freepi",
       "providers": [
         "freepi"
       ],
@@ -1404,7 +1417,7 @@
       ],
       "updatedAt": "2026-12-16T08:43:52Z",
       "npmVersion": null,
-      "icon": null,
+      "icon": "data/icons/github-Johorion-magpie-FreePI-bb90417e.png",
       "install": "magpie plugin add github:Johorion/magpie-FreePI"
     },
     {
@@ -1443,10 +1456,10 @@
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-tdocs",
       "displayName": "腾讯文档",
-      "description": "腾讯文档 AI 的 magpie 供应商：浏览器登录 docs.qq.com 复用本机登录态，走 agentgateway 的 AG-UI 事件流，提供聊天、任务与积分额度。",
+      "description": "Magpie provider for Tencent Docs AI: browser login on docs.qq.com, agentgateway AG-UI event stream relayed as OpenAI chat completions, AI credit quota windows and VIP plan.",
       "summary": "magpie-tdocs：把腾讯文档 AI 接进 magpie。浏览器登录 docs.qq.com、复用本机登录态，不需要 API key；模型目录实时拉取，聊天走 AG-UI 事件流，额度按积分显示。",
-      "version": null,
-      "npmName": null,
+      "version": "0.1.12",
+      "npmName": "@johorion/magpie-tdocs",
       "providers": [
         "tdocs"
       ],
@@ -1500,12 +1513,14 @@
       "repo": "magpie-dongleya",
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-dongleya",
-      "displayName": "magpie-dongleya",
-      "description": "magpie 供应商插件：反代「懂了鸭」AI 模型，额度读取 + 模型选择 + 自动签到",
+      "displayName": "懂了鸭 内置模型",
+      "description": "magpie / OpenCode 供应商插件：反代「懂了鸭」（dongleya.qq.com）的 AI 模型网关。本机浏览器登录态（Local Storage 抠 eureka_token）、11 个模型可选（DeepSeek / Hunyuan / MiniMax / Kimi / GLM）、积分与下载/水印额度读取、每日自动签到与手动签到按钮。",
       "summary": "magpie / OpenCode 供应商插件：把「懂了鸭」（dongleya.qq.com）的 AI 模型反代进 magpie。",
-      "version": null,
-      "npmName": null,
-      "providers": [],
+      "version": "0.1.2",
+      "npmName": "magpie-dongleya",
+      "providers": [
+        "dongleya"
+      ],
       "paused": false,
       "requirements": {
         "card": null,
@@ -1517,8 +1532,8 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-09T02:59:29Z",
-      "npmVersion": null,
-      "icon": null,
+      "npmVersion": "0.1.2",
+      "icon": "data/icons/github-Johorion-magpie-dongleya-e26fb912.png",
       "install": "magpie plugin add github:Johorion/magpie-dongleya"
     },
     {
@@ -1564,7 +1579,7 @@
       "repoUrl": "https://github.com/Johorion/magpie-tokeny",
       "displayName": "Tokeny 内置模型",
       "description": "magpie / OpenCode 供应商插件：反代本机 Tokeny 的「内置模型」网关（deepseek-flash、deepseek-v4-pro、kimi-k3、glm-5.3、MiniMax 等），复用本机 Tokeny 登录（DPAPI 解密 + DPoP/PKCE 自动续期），支持账号积分卡片。",
-      "summary": "magpie / OpenCode 供应商插件：反代本机 Tokeny 的「内置模型」网关（deepseek-flash、deepseek-v4-pro、kimi-k3、glm-5.3、MiniMax 等），复用本机 Tokeny 登录（DPAPI 解密 + DPoP/PKCE 自动续期），支持账号积分卡片。",
+      "summary": "把本机 Tokeny（Tokeny Agent 桌面端）的「内置模型」网关，反代成 magpie 的一个供应商。 登录态直接复用本机 Tokeny 的登录（DPAPI 解密），请求走 Tokeny 的 DPoP + PKCE 授权链，令牌 5 分钟一换、自动续期。",
       "version": "0.1.0",
       "npmName": "magpie-tokeny",
       "providers": [
@@ -1625,10 +1640,12 @@
       "repoUrl": "https://github.com/Johorion/magpie-quark-kbot",
       "displayName": "夸克 Kbot",
       "description": "Magpie provider plugin: Quark Kbot models via Quark browser login (Qwen / DeepSeek / GLM / Kimi / MiniMax + Kbot Agent)",
-      "summary": "把夸克浏览器 / Kbot 里的模型接入 Magpie，供 Magpie、OpenCode、Claude Code 等走 OpenAI 兼容接口的 Agent 使用。",
+      "summary": "通过夸克浏览器登录授权，把 Kbot 的 Qwen3.8 / DeepSeek-V4 / GLM-5.3 / Kimi-K2.7 / MiniMax-M2.5 接进 magpie；支持 Kbot Agent 任务与积分额度显示。",
       "version": "0.3.2",
       "npmName": "@johorion/magpie-quark-kbot",
-      "providers": [],
+      "providers": [
+        "quark"
+      ],
       "paused": false,
       "requirements": {
         "card": null,
