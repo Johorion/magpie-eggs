@@ -48,7 +48,8 @@
     "magpie-plugin-scaffold",
     "magpie-registry",
     "magpie-ima-local-auth",
-    "magpie-kbot"
+    "magpie-kbot",
+    "workbuddy-pro"
   ],
   "liveOnLoad": false,
   "gateSeconds": 10,

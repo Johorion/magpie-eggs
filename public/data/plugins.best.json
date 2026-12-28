@@ -566,9 +566,9 @@
     {
       "provider": "github",
       "owner": "Johorion",
-      "repo": "magpie-workbuddy",
+      "repo": "magpie-workbuddy-Pro",
       "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-workbuddy",
+      "repoUrl": "https://github.com/Johorion/magpie-workbuddy-Pro",
       "displayName": "WorkBuddy 双端",
       "description": "一个包出两张供应商卡：`workbuddy` 对应国服、`workbuddy-ai` 对应国际服。登录三条路（浏览器 / 桌面 / API Key），模型目录跟着账号走，推理流式、工具调用可用，额度、签到与限时补偿各归各。",
       "summary": "WorkBuddy 国服与国际服各一个供应商：浏览器 / 桌面 / API Key 登录，模型目录随账号更新，推理流式带工具调用，额度、签到与限时补偿齐全。",
@@ -588,8 +588,8 @@
       "topics": [],
       "updatedAt": "2026-12-05T02:11:22Z",
       "npmVersion": "0.1.8",
-      "icon": "data/icons/github-Johorion-magpie-workbuddy-61c3c881.png",
-      "install": "magpie plugin add github:Johorion/magpie-workbuddy"
+      "icon": "data/icons/github-Johorion-magpie-workbuddy-Pro-61c3c881.png",
+      "install": "magpie plugin add github:Johorion/magpie-workbuddy-Pro"
     },
     {
       "provider": "github",
@@ -672,31 +672,6 @@
       "npmVersion": "0.10.1",
       "icon": "data/icons/github-Johorion-magpie-ShadowBot-e74e9c3b.png",
       "install": "magpie plugin add github:Johorion/magpie-ShadowBot"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "workbuddy-pro",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/workbuddy-pro",
-      "displayName": "WorkBuddy Pro",
-      "description": "WorkBuddy 的两个版本都做成 Magpie 供应商，成长中心也一起收进来：账号可以取自 Magpie，也能一键导入 JSON（同步进 provider 账号库）；健康探测、每日签到、成长任务、连登、猫猫旅行、看板与定时，全在一个插件页面里。",
-      "summary": "两个版本共用一个插件：WorkBuddy 国内版 workbuddy 与国际版 workbuddy-ai 各自成为一个 Magpie provider，成长中心那套自动化（每日签到、成长任务、连登链、猫猫旅行、看板、定时）也打包在同处。",
-      "version": "1.5.0",
-      "npmName": "workbuddy-pro",
-      "providers": [],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [],
-      "updatedAt": "2026-12-03T03:53:12Z",
-      "npmVersion": "1.5.0",
-      "icon": "data/icons/github-Johorion-workbuddy-pro-38bfacf3.png",
-      "install": "magpie plugin add github:Johorion/workbuddy-pro"
     },
     {
       "provider": "github",
