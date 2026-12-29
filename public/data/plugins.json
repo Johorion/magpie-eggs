@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:08:50.881Z",
+  "generatedAt": "2026-12-29T12:19:05.170Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,70 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-workbuddy-win",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-workbuddy-win",
+      "displayName": "WorkBuddy Windows 双端",
+      "description": "Windows 专用版（基于 @johorion/magpie-workbuddy 0.3.15）：WorkBuddy 国内版 + 国际版 for Magpie，自动探测本机 Windows 官方 WorkBuddy 客户端（含 D:\\AI\\workbuddy）并用其内置图灵盾 turing_sdk.node 在本机签发 X-Device-Token。",
+      "summary": "Windows 专用版：在 Windows 本机直接调用官方 WorkBuddy 客户端内置的图灵盾 SDK 签发 X-Device-Token；一个包提供 WorkBuddy 国内版与国际版两个 provider，支持浏览器/桌面/API Key 登录、登录续期、模型目录、额度与签到。",
+      "version": "0.3.15-win.4",
+      "npmName": "magpie-workbuddy-win",
+      "providers": [
+        "workbuddy",
+        "workbuddy-ai"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "magpie",
+        "magpie-plugin",
+        "opencode-plugin",
+        "workbuddy"
+      ],
+      "updatedAt": "2026-12-29T12:15:34Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-workbuddy-win-61c3c881.png",
+      "install": "magpie plugin add github:Johorion/magpie-workbuddy-win"
+    },
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-workbuddy-Pro",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-workbuddy-Pro",
+      "displayName": "WorkBuddy 双端",
+      "description": "WorkBuddy 国内版 + 国际版一个包两个供应商 for Magpie：与客户端版本对齐、登录续期、设备身份、节流与隐藏型号。",
+      "summary": "一个包两个供应商：WorkBuddy 国内版与国际版各一个 provider。浏览器 / 桌面 / API Key 登录，模型目录随账号更新，含隐藏型号、登录续期、设备身份与请求节流。",
+      "version": "0.3.20",
+      "npmName": "@johorion/magpie-workbuddy",
+      "providers": [
+        "workbuddy",
+        "workbuddy-ai"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "magpie-plugin",
+        "opencode-plugin"
+      ],
+      "updatedAt": "2026-12-29T12:15:31Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-workbuddy-Pro-61c3c881.png",
+      "install": "magpie plugin add github:Johorion/magpie-workbuddy-Pro"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -40,70 +104,6 @@
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-chatglm-plus-18ee182d.png",
       "install": "magpie plugin add github:Johorion/magpie-chatglm-plus"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-workbuddy-Pro",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-workbuddy-Pro",
-      "displayName": "WorkBuddy 双端",
-      "description": "WorkBuddy 国内版 + 国际版一个包两个供应商 for Magpie：与客户端版本对齐、登录续期、设备身份、节流与隐藏型号。",
-      "summary": "一个包两个供应商：WorkBuddy 国内版与国际版各一个 provider。浏览器 / 桌面 / API Key 登录，模型目录随账号更新，含隐藏型号、登录续期、设备身份与请求节流。",
-      "version": "0.3.19",
-      "npmName": "@johorion/magpie-workbuddy",
-      "providers": [
-        "workbuddy",
-        "workbuddy-ai"
-      ],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [
-        "magpie-plugin",
-        "opencode-plugin"
-      ],
-      "updatedAt": "2026-12-29T11:06:10Z",
-      "npmVersion": null,
-      "icon": "data/icons/github-Johorion-magpie-workbuddy-Pro-61c3c881.png",
-      "install": "magpie plugin add github:Johorion/magpie-workbuddy-Pro"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-workbuddy-win",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-workbuddy-win",
-      "displayName": "WorkBuddy Windows 双端",
-      "description": "Windows 专用版（基于 @johorion/magpie-workbuddy 0.3.15）：WorkBuddy 国内版 + 国际版 for Magpie，自动探测本机 Windows 官方 WorkBuddy 客户端（含 D:\\AI\\workbuddy）并用其内置图灵盾 turing_sdk.node 在本机签发 X-Device-Token。",
-      "summary": "Windows 专用版：在 Windows 本机直接调用官方 WorkBuddy 客户端内置的图灵盾 SDK 签发 X-Device-Token；一个包提供 WorkBuddy 国内版与国际版两个 provider，支持浏览器/桌面/API Key 登录、登录续期、模型目录、额度与签到。",
-      "version": "0.3.15-win.3",
-      "npmName": "magpie-workbuddy-win",
-      "providers": [
-        "workbuddy",
-        "workbuddy-ai"
-      ],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [
-        "magpie",
-        "magpie-plugin",
-        "opencode-plugin",
-        "workbuddy"
-      ],
-      "updatedAt": "2026-12-29T10:49:20Z",
-      "npmVersion": null,
-      "icon": "data/icons/github-Johorion-magpie-workbuddy-win-61c3c881.png",
-      "install": "magpie plugin add github:Johorion/magpie-workbuddy-win"
     },
     {
       "provider": "github",
