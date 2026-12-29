@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:27:03.962Z",
+  "generatedAt": "2026-12-29T10:37:08.957Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,38 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "chatglm-bridge",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/chatglm-bridge",
+      "displayName": "ChatGLM Bridge 智谱清言",
+      "description": "智谱清言 chatglm.cn 反代插件 / unofficial chatglm.cn reverse proxy plugin for Magpie & OpenCode",
+      "summary": "智谱清言 chatglm.cn 反代插件：把你的清言网页版账号接进 Magpie，在 OpenCode、Claude Code 等客户端里用 GLM-5.4、GLM-5.3 和 GLM-5.3-Flash。用的是网页版积分，不需要 API Key。",
+      "version": "0.2.0",
+      "npmName": "chatglm-bridge",
+      "providers": [],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "chatglm",
+        "glm",
+        "magpie",
+        "magpie-plugin",
+        "opencode-plugin",
+        "zhipu"
+      ],
+      "updatedAt": "2026-12-29T10:36:17Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-chatglm-bridge-9b86c518.png",
+      "install": "magpie plugin add github:Johorion/chatglm-bridge"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
