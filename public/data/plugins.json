@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:53:24.474Z",
+  "generatedAt": "2026-12-29T08:18:46.141Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,36 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-freecode-plus",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-freecode-plus",
+      "displayName": "Freecode Bridge",
+      "description": "magpie/OpenCode provider plugin for freecode (freecode.sh): browser sign-in, funded models over the desktop inference surface",
+      "summary": "把 freecode 的免费模型接成 magpie / OpenCode 供应商插件，经 magpie 网关供 DSH、Codex、Hermes 等编程程序使用。",
+      "version": "0.4.2-nas.2",
+      "npmName": "magpie-freecode-plus",
+      "providers": [],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "freecode",
+        "magpie",
+        "magpie-plugin",
+        "opencode-plugin"
+      ],
+      "updatedAt": "2026-12-29T08:17:51Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-freecode-plus-90b02be0.png",
+      "install": "magpie plugin add github:Johorion/magpie-freecode-plus"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -40,36 +70,6 @@
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-raccoon-plus-0635f391.png",
       "install": "magpie plugin add github:Johorion/magpie-raccoon-plus"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-freecode",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-freecode",
-      "displayName": "Freecode Bridge",
-      "description": "magpie/OpenCode provider plugin for freecode (freecode.sh): browser sign-in, funded models over the desktop inference surface",
-      "summary": "把 freecode 的免费模型接成 magpie / OpenCode 供应商插件，经 magpie 网关供 Claude Code、DSH、Codex、Hermes 等编程程序使用。",
-      "version": "0.3.1",
-      "npmName": "freecode-bridge",
-      "providers": [],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [
-        "freecode",
-        "magpie",
-        "magpie-plugin",
-        "opencode-plugin"
-      ],
-      "updatedAt": "2026-12-28T13:54:34Z",
-      "npmVersion": null,
-      "icon": "data/icons/github-Johorion-magpie-freecode-90b02be0.png",
-      "install": "magpie plugin add github:Johorion/magpie-freecode"
     },
     {
       "provider": "github",
