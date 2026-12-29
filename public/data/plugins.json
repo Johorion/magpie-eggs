@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:39:02.889Z",
+  "generatedAt": "2026-12-29T08:40:22.824Z",
   "authors": [
     {
       "provider": "github",
@@ -17,7 +17,7 @@
       "repoUrl": "https://github.com/Johorion/magpie-quwork-max",
       "displayName": "QuWork",
       "description": "magpie provider for QuWork: phone + SMS login, a points and quota card, and QuWork's Anthropic-compatible model gateway.",
-      "summary": "QuWork 手机号验证码登录，每次登录从 4 个邀请码里随机提交一个；额度卡片显示积分余额与订阅积分，并提供 QuWork 的 Anthropic 兼容模型。",
+      "summary": "QuWork 手机号验证码登录；额度卡片显示积分余额与订阅积分，并提供 QuWork 的 Anthropic 兼容模型。",
       "version": "0.1.6",
       "npmName": "magpie-quwork-max",
       "providers": [
