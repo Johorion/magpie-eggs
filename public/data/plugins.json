@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:18:46.141Z",
+  "generatedAt": "2026-12-29T08:22:48.644Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,38 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-quwork-max",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-quwork-max",
+      "displayName": "QuWork",
+      "description": "magpie provider for QuWork Max: phone + SMS login, a points and quota card, random invite codes on every login, and QuWork's Anthropic-compatible model gateway.",
+      "summary": "QuWork 手机号验证码登录，每次登录从 4 个邀请码里随机提交一个；额度卡片显示积分余额与订阅积分，并提供 QuWork 的 Anthropic 兼容模型。",
+      "version": "0.1.5",
+      "npmName": "magpie-quwork-max",
+      "providers": [
+        "quwork"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "magpie",
+        "magpie-plugin",
+        "opencode-plugin",
+        "quwork"
+      ],
+      "updatedAt": "2026-12-29T08:21:50Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-quwork-max-76d13509.png",
+      "install": "magpie plugin add github:Johorion/magpie-quwork-max"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
