@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:19:16.779Z",
+  "generatedAt": "2026-12-29T10:27:03.962Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,67 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-workbuddy-Pro",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-workbuddy-Pro",
+      "displayName": "WorkBuddy 双端",
+      "description": "WorkBuddy 国内版 + 国际版一个包两个供应商 for Magpie：与客户端版本对齐、登录续期、设备身份、节流与隐藏型号。",
+      "summary": "一个包两个供应商：WorkBuddy 国内版与国际版各一个 provider。浏览器 / 桌面 / API Key 登录，模型目录随账号更新，含隐藏型号、登录续期、设备身份与请求节流。",
+      "version": "0.3.17",
+      "npmName": "@johorion/magpie-workbuddy",
+      "providers": [
+        "workbuddy",
+        "workbuddy-ai"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "magpie-plugin",
+        "opencode-plugin"
+      ],
+      "updatedAt": "2026-12-29T10:21:33Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-workbuddy-Pro-61c3c881.png",
+      "install": "magpie plugin add github:Johorion/magpie-workbuddy-Pro"
+    },
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-freecode-plus",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-freecode-plus",
+      "displayName": "Freecode Bridge",
+      "description": "magpie/OpenCode provider plugin for freecode (freecode.sh): browser sign-in, funded models over the desktop inference surface",
+      "summary": "把 freecode 的免费模型接成 magpie / OpenCode 供应商插件，经 magpie 网关供 DSH、Codex、Hermes 等编程程序使用。",
+      "version": "0.4.2-nas.2",
+      "npmName": "magpie-freecode-plus",
+      "providers": [],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "freecode",
+        "magpie",
+        "magpie-plugin",
+        "opencode-plugin"
+      ],
+      "updatedAt": "2026-12-29T10:21:06Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-freecode-plus-90b02be0.png",
+      "install": "magpie plugin add github:Johorion/magpie-freecode-plus"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -77,36 +138,6 @@
     {
       "provider": "github",
       "owner": "Johorion",
-      "repo": "magpie-freecode-plus",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-freecode-plus",
-      "displayName": "Freecode Bridge",
-      "description": "magpie/OpenCode provider plugin for freecode (freecode.sh): browser sign-in, funded models over the desktop inference surface",
-      "summary": "把 freecode 的免费模型接成 magpie / OpenCode 供应商插件，经 magpie 网关供 DSH、Codex、Hermes 等编程程序使用。",
-      "version": "0.4.2-nas.2",
-      "npmName": "magpie-freecode-plus",
-      "providers": [],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [
-        "freecode",
-        "magpie",
-        "magpie-plugin",
-        "opencode-plugin"
-      ],
-      "updatedAt": "2026-12-29T08:17:51Z",
-      "npmVersion": null,
-      "icon": "data/icons/github-Johorion-magpie-freecode-plus-90b02be0.png",
-      "install": "magpie plugin add github:Johorion/magpie-freecode-plus"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
       "repo": "magpie-raccoon-plus",
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-raccoon-plus",
@@ -166,37 +197,6 @@
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-sophteam-929cc4c1.png",
       "install": "magpie plugin add github:Johorion/magpie-sophteam"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-workbuddy-Pro",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-workbuddy-Pro",
-      "displayName": "WorkBuddy 双端",
-      "description": "WorkBuddy 国内版 + 国际版一个包两个供应商 for Magpie：与客户端版本对齐、登录续期、设备身份、节流与隐藏型号。",
-      "summary": "一个包两个供应商：WorkBuddy 国内版与国际版各一个 provider。浏览器 / 桌面 / API Key 登录，模型目录随账号更新，含隐藏型号、登录续期、设备身份与请求节流。",
-      "version": "0.3.16",
-      "npmName": "@johorion/magpie-workbuddy",
-      "providers": [
-        "workbuddy",
-        "workbuddy-ai"
-      ],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [
-        "magpie-plugin",
-        "opencode-plugin"
-      ],
-      "updatedAt": "2026-12-28T12:23:17Z",
-      "npmVersion": null,
-      "icon": "data/icons/github-Johorion-magpie-workbuddy-Pro-61c3c881.png",
-      "install": "magpie plugin add github:Johorion/magpie-workbuddy-Pro"
     },
     {
       "provider": "github",
