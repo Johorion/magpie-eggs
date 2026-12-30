@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T10:21:58.046Z",
+  "generatedAt": "2026-12-30T10:34:03.943Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,33 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-codar",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-codar",
+      "displayName": "科搭 Codar",
+      "description": "科搭 Codar 的 magpie / OpenCode 供应商插件：23 个模型、每日签到、点数余额进度条；聊天经官方 codar.exe serve 本地运行时桥接。",
+      "summary": "科搭 Codar 供应商插件：23 个模型、每日签到、点数余额进度条，聊天经官方 codar.exe serve 本地运行时桥接。",
+      "version": "0.3.8",
+      "npmName": "magpie-codar",
+      "providers": [
+        "codar"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [],
+      "updatedAt": "2026-12-30T10:33:30Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-codar-0918146c.png",
+      "install": "magpie plugin add github:Johorion/magpie-codar"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -789,33 +816,6 @@
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-MuseWork-0ea2d7d4.png",
       "install": "magpie plugin add github:Johorion/magpie-MuseWork"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-codar",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-codar",
-      "displayName": "科搭 Codar",
-      "description": "科搭 Codar 的 magpie / OpenCode 供应商插件：23 个模型、每日签到、点数余额进度条；聊天经官方 codar.exe serve 本地运行时桥接。",
-      "summary": "科搭 Codar 供应商插件：23 个模型、每日签到、点数余额进度条，聊天经官方 codar.exe serve 本地运行时桥接。",
-      "version": "0.3.7",
-      "npmName": "magpie-codar",
-      "providers": [
-        "codar"
-      ],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [],
-      "updatedAt": "2026-12-25T06:31:10Z",
-      "npmVersion": null,
-      "icon": "data/icons/github-Johorion-magpie-codar-0918146c.png",
-      "install": "magpie plugin add github:Johorion/magpie-codar"
     },
     {
       "provider": "github",
