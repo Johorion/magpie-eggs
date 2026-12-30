@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:27:56.471Z",
+  "generatedAt": "2026-12-30T15:49:04.991Z",
   "authors": [
     {
       "provider": "github",
@@ -18,7 +18,7 @@
       "displayName": "Trae",
       "description": "Unofficial community provider plugin for magpie / OpenCode: browser sign-in for Trae CN (trae.cn) and Trae Global (trae.ai), a 22-model public catalog for Trae CN with clean ids, 1M/K context labels and normalized model echo, v5 first with agent-task 4011 fallback, plus retries and stream timeouts.",
       "summary": "Trae CN 与 Trae Global 接进 magpie：Trae 自己的浏览器登录，Trae CN 精简 22 个公开模型（干净 id、1M/K 上下文徽章、回显归一），4011 时自动切换 agent 任务与 v5 generate 双通道兜底。",
-      "version": "0.2.114-nas.20261230-r4",
+      "version": "0.2.114-nas.20261230-r5",
       "npmName": "magpie-trae-auth",
       "providers": [
         "trae-cn",
@@ -39,7 +39,7 @@
         "trae-ai",
         "trae-cn"
       ],
-      "updatedAt": "2026-12-30T15:22:50Z",
+      "updatedAt": "2026-12-30T15:43:19Z",
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-trae-auth-0eed8c12.png",
       "install": "magpie plugin add github:Johorion/magpie-trae-auth"
