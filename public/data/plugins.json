@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:03:23.643Z",
+  "generatedAt": "2026-12-30T08:04:18.401Z",
   "authors": [
     {
       "provider": "github",
@@ -18,7 +18,7 @@
       "displayName": "magpie-raccoon-plus",
       "description": "magpie / OpenCode 供应商插件：把商汤小浣熊（xiaohuanxiong.com）接成模型供应商 —— 官方客户端同款身份指纹与登录续期、每日积分自动领取、动态模型目录/倍率、额度看板、Cliproxy 出口。",
       "summary": "把商汤小浣熊（xiaohuanxiong.com）接成 magpie 供应商：对齐官方客户端 1.3.7 的分层身份头与 IAM 续期、Android 手机档案无头自动签到、动态模型目录与倍率、积分/额度看板、Cliproxy 出口。",
-      "version": "0.2.40",
+      "version": "0.2.41",
       "npmName": "magpie-raccoon-plus",
       "providers": [
         "raccoon"
