@@ -1,14 +1,43 @@
 {
-  "generatedAt": "2026-12-30T03:54:43.454Z",
+  "generatedAt": "2026-12-30T04:35:29.099Z",
   "authors": [
     {
       "provider": "github",
       "owner": "Johorion",
-      "avatar": null
+      "avatar": "data/authors/github-Johorion.png"
     }
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-clixad",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-clixad",
+      "displayName": "Clixad",
+      "description": "magpie provider plugin: Clixad models on your own account. The plugin runs Clixad's ad layer so free-tier turns draw from the daily free pool, then falls back to account credits; premium models are gated by account tier.",
+      "summary": "把 Clixad 接入 Magpie：账号允许广告匹配时免费档先用每日广告免费额度再用积分；高级模型按账号等级解锁，支持额度卡片、签到与积分操作。",
+      "version": "0.2.1",
+      "npmName": "magpie-clixad",
+      "providers": [
+        "clixad"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "magpie-plugin"
+      ],
+      "updatedAt": "2026-12-30T04:34:59Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-clixad-3c9d3983.png",
+      "install": "magpie plugin add github:Johorion/magpie-clixad"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
