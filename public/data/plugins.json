@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:55:57.163Z",
+  "generatedAt": "2026-12-31T00:59:28.177Z",
   "authors": [
     {
       "provider": "github",
@@ -47,8 +47,8 @@
       "displayName": "华为云 HUAWEI",
       "description": "Huawei Cloud for magpie: OfficeAce (果办) and CodeArts (码道) in one package — OAuth sign-in, live models, credit windows, daily check-in, and safe-by-default options.",
       "summary": "非官方：一个包接华为云两个 provider —— 果办 OfficeAce（可计费模型、实时倍率、积分、每日签到）与码道 CodeArts（编码模型、每日签到、最新/首选账号自动邀请）。",
-      "version": "0.3.10",
-      "npmName": "magpie-officeace",
+      "version": "0.3.13",
+      "npmName": "magpie-officeace-plus",
       "providers": [
         "officeace",
         "codearts"
