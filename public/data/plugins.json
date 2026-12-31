@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:54:30.333Z",
+  "generatedAt": "2026-12-31T00:55:57.163Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,65 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-teleagent-plus",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-teleagent-plus",
+      "displayName": "TeleAgent 星辰超级智能体 Plus",
+      "description": "TeleAgent 星辰超级智能体 Plus：把 TeleAgent（中国电信天翼 AI）接进 magpie。",
+      "summary": "TeleAgent 星辰超级智能体 Plus：把 TeleAgent（中国电信天翼 AI）接进 magpie。",
+      "version": "0.10.0",
+      "npmName": "magpie-teleagent-plus",
+      "providers": [
+        "teleagent"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "magpie-plugin"
+      ],
+      "updatedAt": "2026-12-31T00:55:44Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-teleagent-plus-086fb88c.png",
+      "install": "magpie plugin add github:Johorion/magpie-teleagent-plus"
+    },
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-officeace-plus",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-officeace-plus",
+      "displayName": "华为云 HUAWEI",
+      "description": "Huawei Cloud for magpie: OfficeAce (果办) and CodeArts (码道) in one package — OAuth sign-in, live models, credit windows, daily check-in, and safe-by-default options.",
+      "summary": "非官方：一个包接华为云两个 provider —— 果办 OfficeAce（可计费模型、实时倍率、积分、每日签到）与码道 CodeArts（编码模型、每日签到、最新/首选账号自动邀请）。",
+      "version": "0.3.10",
+      "npmName": "magpie-officeace",
+      "providers": [
+        "officeace",
+        "codearts"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "magpie-plugin"
+      ],
+      "updatedAt": "2026-12-31T00:55:31Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-officeace-plus-f60863b3.png",
+      "install": "magpie plugin add github:Johorion/magpie-officeace-plus"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -1168,36 +1227,6 @@
     {
       "provider": "github",
       "owner": "Johorion",
-      "repo": "magpie-officeace-plus",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-officeace-plus",
-      "displayName": "华为云 HUAWEI",
-      "description": "Huawei Cloud for magpie: OfficeAce (果办) and CodeArts (码道) in one package — OAuth sign-in, live models, credit windows, daily check-in, and safe-by-default options.",
-      "summary": "非官方：一个包接华为云两个 provider —— 果办 OfficeAce（可计费模型、实时倍率、积分、每日签到）与码道 CodeArts（编码模型、每日签到、最新/首选账号自动邀请）。",
-      "version": "0.3.10",
-      "npmName": "magpie-officeace",
-      "providers": [
-        "officeace",
-        "codearts"
-      ],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [
-        "magpie-plugin"
-      ],
-      "updatedAt": "2026-12-25T06:26:23Z",
-      "npmVersion": null,
-      "icon": "data/icons/github-Johorion-magpie-officeace-plus-f60863b3.png",
-      "install": "magpie plugin add github:Johorion/magpie-officeace-plus"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
       "repo": "magpie-alysis-auth",
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-alysis-auth",
@@ -1789,35 +1818,6 @@
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-quark-kbot-4609da0d.png",
       "install": "magpie plugin add github:Johorion/magpie-quark-kbot"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-TeleAgent",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-TeleAgent",
-      "displayName": "TeleAgent 星辰",
-      "description": "TeleAgent（星辰超级智能体，中国电信天翼 AI）在 magpie 里的供应商：登录、请求签名、模型目录、积分余额、自动续期都由插件处理。",
-      "summary": "TeleAgent 由中国电信天翼 AI 出品（星辰超级智能体），这里把它接成 magpie 的供应商。",
-      "version": "0.8.1",
-      "npmName": "@johorion/magpie-teleagent",
-      "providers": [
-        "teleagent"
-      ],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [
-        "magpie-plugin"
-      ],
-      "updatedAt": "2026-12-05T05:23:06Z",
-      "npmVersion": "0.8.1",
-      "icon": "data/icons/github-Johorion-magpie-TeleAgent-086fb88c.png",
-      "install": "magpie plugin add github:Johorion/magpie-TeleAgent"
     },
     {
       "provider": "github",
