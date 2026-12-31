@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:05:32.643Z",
+  "generatedAt": "2026-12-31T01:06:31.999Z",
   "authors": [
     {
       "provider": "github",
@@ -36,7 +36,7 @@
         "opencode",
         "teleagent"
       ],
-      "updatedAt": "2026-12-31T01:05:14Z",
+      "updatedAt": "2026-12-31T01:06:10Z",
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-teleagent-plus-086fb88c.png",
       "install": "magpie plugin add github:Johorion/magpie-teleagent-plus"
