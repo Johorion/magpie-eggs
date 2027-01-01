@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:40:03.603Z",
+  "generatedAt": "2027-01-01T07:28:07.732Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,36 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-freecode-plus",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-freecode-plus",
+      "displayName": "Freecode Bridge",
+      "description": "magpie/OpenCode provider plugin for freecode (freecode.sh): browser sign-in, funded models over the desktop inference surface",
+      "summary": "把 freecode 的免费模型接成 magpie / OpenCode 供应商插件，经 magpie 网关供 DSH、Codex、Hermes 等编程程序使用。",
+      "version": "0.4.2-nas.3",
+      "npmName": "magpie-freecode-plus",
+      "providers": [],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 3,
+      "topics": [
+        "freecode",
+        "magpie",
+        "magpie-plugin",
+        "opencode-plugin"
+      ],
+      "updatedAt": "2027-01-01T07:21:50Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-freecode-plus-90b02be0.png",
+      "install": "magpie plugin add github:Johorion/magpie-freecode-plus"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -413,36 +443,6 @@
     {
       "provider": "github",
       "owner": "Johorion",
-      "repo": "magpie-freecode-plus",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-freecode-plus",
-      "displayName": "Freecode Bridge",
-      "description": "magpie/OpenCode provider plugin for freecode (freecode.sh): browser sign-in, funded models over the desktop inference surface",
-      "summary": "把 freecode 的免费模型接成 magpie / OpenCode 供应商插件，经 magpie 网关供 DSH、Codex、Hermes 等编程程序使用。",
-      "version": "0.4.2-nas.2",
-      "npmName": "magpie-freecode-plus",
-      "providers": [],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 3,
-      "topics": [
-        "freecode",
-        "magpie",
-        "magpie-plugin",
-        "opencode-plugin"
-      ],
-      "updatedAt": "2026-12-29T10:21:06Z",
-      "npmVersion": null,
-      "icon": "data/icons/github-Johorion-magpie-freecode-plus-90b02be0.png",
-      "install": "magpie plugin add github:Johorion/magpie-freecode-plus"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
       "repo": "magpie-quwork-max",
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-quwork-max",
@@ -555,7 +555,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:34:43Z",
-      "npmVersion": "0.1.2",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-surething-a7f7a111.png",
       "install": "magpie plugin add github:Johorion/magpie-surething"
     },
@@ -615,7 +615,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:34:34Z",
-      "npmVersion": "0.1.6",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-opc-auth-c5ce3224.png",
       "install": "magpie plugin add github:Johorion/magpie-opc-auth"
     },
@@ -674,7 +674,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:34:25Z",
-      "npmVersion": "1.0.0",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-magicrew-auth-847d2c00.png",
       "install": "magpie plugin add github:Johorion/magpie-magicrew-auth"
     },
@@ -703,7 +703,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:34:17Z",
-      "npmVersion": "0.4.3",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-ima-free-copilot-d0f7ef0c.png",
       "install": "magpie plugin add github:Johorion/magpie-ima-free-copilot"
     },
@@ -732,7 +732,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:34:17Z",
-      "npmVersion": "0.1.18",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-croli-75e63c51.png",
       "install": "magpie plugin add github:Johorion/magpie-croli"
     },
@@ -790,7 +790,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:33:45Z",
-      "npmVersion": "0.8.1",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-cloudbase-61a4943f.png",
       "install": "magpie plugin add github:Johorion/magpie-cloudbase"
     },
@@ -821,7 +821,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:31:44Z",
-      "npmVersion": "0.3.0",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-astudio-full-1692fac3.png",
       "install": "magpie plugin add github:Johorion/magpie-astudio-full"
     },
@@ -850,7 +850,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:31:39Z",
-      "npmVersion": "0.2.10",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-PhanthyCode-78d2f9c5.png",
       "install": "magpie plugin add github:Johorion/magpie-PhanthyCode"
     },
@@ -906,7 +906,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:31:23Z",
-      "npmVersion": "0.1.9",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-accio-auth-1b411da2.png",
       "install": "magpie plugin add github:Johorion/magpie-accio-auth"
     },
@@ -964,7 +964,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:30:31Z",
-      "npmVersion": "0.3.9",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-wps-lingxi-cb8230ca.png",
       "install": "magpie plugin add github:Johorion/magpie-wps-lingxi"
     },
@@ -994,7 +994,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:30:30Z",
-      "npmVersion": "0.6.2",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-qwenwork-affiliate-c2540c14.png",
       "install": "magpie plugin add github:Johorion/magpie-qwenwork-affiliate"
     },
@@ -1021,7 +1021,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:30:20Z",
-      "npmVersion": "1.1.1",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-Jet-Hub-8fdea5ea.png",
       "install": "magpie plugin add github:Johorion/magpie-Jet-Hub"
     },
@@ -1050,7 +1050,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:30:16Z",
-      "npmVersion": "0.4.1",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-dclaw-d611aeee.png",
       "install": "magpie plugin add github:Johorion/magpie-dclaw"
     },
@@ -1079,7 +1079,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:30:15Z",
-      "npmVersion": "0.1.1",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-cnb-auth-251e3679.png",
       "install": "magpie plugin add github:Johorion/magpie-cnb-auth"
     },
@@ -1137,7 +1137,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:30:04Z",
-      "npmVersion": "0.3.2",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-intern-ai-8b8b993f.png",
       "install": "magpie plugin add github:Johorion/magpie-intern-ai"
     },
@@ -1166,7 +1166,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:29:54Z",
-      "npmVersion": "0.1.7",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-DuckAI-eedb2e73.png",
       "install": "magpie plugin add github:Johorion/magpie-DuckAI"
     },
@@ -1223,7 +1223,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:29:09Z",
-      "npmVersion": "0.5.7",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-loomy-auth-856b3b3b.png",
       "install": "magpie plugin add github:Johorion/magpie-loomy-auth"
     },
@@ -1252,7 +1252,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:26:17Z",
-      "npmVersion": "0.1.16",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-alysis-auth-9fa5b1d5.png",
       "install": "magpie plugin add github:Johorion/magpie-alysis-auth"
     },
@@ -1310,7 +1310,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:26:06Z",
-      "npmVersion": "0.2.0",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-musework-plus-0ea2d7d4.png",
       "install": "magpie plugin add github:Johorion/magpie-musework-plus"
     },
@@ -1373,7 +1373,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:25:53Z",
-      "npmVersion": "0.1.41",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-dumate-max-09df4f69.png",
       "install": "magpie plugin add github:Johorion/magpie-dumate-max"
     },
@@ -1402,7 +1402,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-25T06:25:48Z",
-      "npmVersion": "0.4.13",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-trustoken-auth-4d32777c.png",
       "install": "magpie plugin add github:Johorion/magpie-trustoken-auth"
     },
@@ -1519,7 +1519,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-16T08:45:13Z",
-      "npmVersion": "0.1.2",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-AgentOne-31f2417c.png",
       "install": "magpie plugin add github:Johorion/magpie-AgentOne"
     },
@@ -1664,7 +1664,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-09T05:05:33Z",
-      "npmVersion": "0.1.7",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-tianxi-eae83ac7.png",
       "install": "magpie plugin add github:Johorion/magpie-tianxi"
     },
@@ -1693,7 +1693,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-09T02:59:29Z",
-      "npmVersion": "0.1.2",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-dongleya-e26fb912.png",
       "install": "magpie plugin add github:Johorion/magpie-dongleya"
     },
@@ -1762,7 +1762,7 @@
         "tokeny"
       ],
       "updatedAt": "2026-12-07T06:03:03Z",
-      "npmVersion": "0.1.0",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-tokeny-c2972cbf.png",
       "install": "magpie plugin add github:Johorion/magpie-tokeny"
     },
@@ -1789,7 +1789,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-06T14:43:38Z",
-      "npmVersion": "0.4.0",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-todesk-ai-f58878a3.png",
       "install": "magpie plugin add github:Johorion/magpie-todesk-ai"
     },
@@ -1845,7 +1845,7 @@
         "magpie-plugin"
       ],
       "updatedAt": "2026-12-05T02:11:28Z",
-      "npmVersion": "0.6.2",
+      "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-Capy-29a6eefa.png",
       "install": "magpie plugin add github:Johorion/magpie-Capy"
     }
