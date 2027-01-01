@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:48:37.790Z",
+  "generatedAt": "2027-01-01T06:18:13.397Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,39 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-flowith",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-flowith",
+      "displayName": "Flowith",
+      "description": "Flowith 网页会话的 magpie 供应商：粘贴 flowith.io 登录会话，接入它的模型目录，OpenAI 兼容流式对话，支持工具调用。",
+      "summary": "Flowith 网页会话反代：用 flowith.io 登录会话接入它的模型目录，OpenAI 兼容流式对话，工具调用可用。",
+      "version": "0.4.1",
+      "npmName": "magpie-flowith",
+      "providers": [
+        "flowith"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "flowith",
+        "magpie",
+        "magpie-plugin",
+        "opencode",
+        "opencode-plugin"
+      ],
+      "updatedAt": "2027-01-01T06:17:40Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-flowith-f333760c.png",
+      "install": "magpie plugin add github:Johorion/magpie-flowith"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
