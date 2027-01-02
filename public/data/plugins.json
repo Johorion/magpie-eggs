@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:30:55.277Z",
+  "generatedAt": "2027-01-02T09:14:19.155Z",
   "authors": [
     {
       "provider": "github",
@@ -35,7 +35,7 @@
         "magpie-plugin",
         "opencode-plugin"
       ],
-      "updatedAt": "2027-01-02T06:24:29Z",
+      "updatedAt": "2027-01-02T08:52:25Z",
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-workbuddy-Pro-61c3c881.png",
       "install": "magpie plugin add github:Johorion/magpie-workbuddy-Pro"
