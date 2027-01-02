@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T02:15:29.754Z",
+  "generatedAt": "2027-01-02T04:01:26.161Z",
   "authors": [
     {
       "provider": "github",
@@ -9,6 +9,37 @@
   ],
   "magpie": null,
   "plugins": [
+    {
+      "provider": "github",
+      "owner": "Johorion",
+      "repo": "magpie-workbuddy-Pro",
+      "host": "github.com",
+      "repoUrl": "https://github.com/Johorion/magpie-workbuddy-Pro",
+      "displayName": "WorkBuddy 双端",
+      "description": "WorkBuddy 国内版 + 国际版一个包两个供应商 for Magpie：与客户端版本对齐、登录续期、设备身份、节流与隐藏型号。",
+      "summary": "一个包两个供应商：WorkBuddy 国内版与国际版各一个 provider。浏览器 / 桌面 / API Key 登录，模型目录随账号更新，含隐藏型号、登录续期、设备身份与请求节流。",
+      "version": "0.3.26",
+      "npmName": "@johorion/magpie-workbuddy",
+      "providers": [
+        "workbuddy",
+        "workbuddy-ai"
+      ],
+      "paused": false,
+      "requirements": {
+        "card": null,
+        "realname": null,
+        "phone": null
+      },
+      "stars": 0,
+      "topics": [
+        "magpie-plugin",
+        "opencode-plugin"
+      ],
+      "updatedAt": "2027-01-02T03:58:50Z",
+      "npmVersion": null,
+      "icon": "data/icons/github-Johorion-magpie-workbuddy-Pro-61c3c881.png",
+      "install": "magpie plugin add github:Johorion/magpie-workbuddy-Pro"
+    },
     {
       "provider": "github",
       "owner": "Johorion",
@@ -37,37 +68,6 @@
       "npmVersion": null,
       "icon": "data/icons/github-Johorion-magpie-marvis-plus-03e75ad6.png",
       "install": "magpie plugin add github:Johorion/magpie-marvis-plus"
-    },
-    {
-      "provider": "github",
-      "owner": "Johorion",
-      "repo": "magpie-workbuddy-Pro",
-      "host": "github.com",
-      "repoUrl": "https://github.com/Johorion/magpie-workbuddy-Pro",
-      "displayName": "WorkBuddy 双端",
-      "description": "WorkBuddy 国内版 + 国际版一个包两个供应商 for Magpie：与客户端版本对齐、登录续期、设备身份、节流与隐藏型号。",
-      "summary": "一个包两个供应商：WorkBuddy 国内版与国际版各一个 provider。浏览器 / 桌面 / API Key 登录，模型目录随账号更新，含隐藏型号、登录续期、设备身份与请求节流。",
-      "version": "0.3.25",
-      "npmName": "@johorion/magpie-workbuddy",
-      "providers": [
-        "workbuddy",
-        "workbuddy-ai"
-      ],
-      "paused": false,
-      "requirements": {
-        "card": null,
-        "realname": null,
-        "phone": null
-      },
-      "stars": 0,
-      "topics": [
-        "magpie-plugin",
-        "opencode-plugin"
-      ],
-      "updatedAt": "2027-01-01T12:34:58Z",
-      "npmVersion": null,
-      "icon": "data/icons/github-Johorion-magpie-workbuddy-Pro-61c3c881.png",
-      "install": "magpie plugin add github:Johorion/magpie-workbuddy-Pro"
     },
     {
       "provider": "github",
@@ -1178,7 +1178,7 @@
       "repoUrl": "https://github.com/Johorion/magpie-mira-plus",
       "displayName": "Mira Plus",
       "description": "Mira（Mirasim）中转供应商 for Magpie，支持防风控请求对齐。",
-      "summary": "节流与退避是纯增量：请求体、签名头、封包规则一律不动。",
+      "summary": "Mira（Mirasim）中转供应商 for Magpie，支持防风控请求对齐。",
       "version": "0.3.1",
       "npmName": "magpie-mira-plus",
       "providers": [],
@@ -1472,10 +1472,10 @@
       "host": "github.com",
       "repoUrl": "https://github.com/Johorion/magpie-nuwax",
       "displayName": "女娲 Nuwax",
-      "description": "女娲 Nuwax 的 magpie 供应商：纯 HTTP 接入 nuwax.com，支持浏览器登录、ticket 导入、智能体对话、额度查询与提示词工具调用桥接。",
+      "description": "女娲 Nuwax 的 magpie 供应商：纯 HTTP 接入 nuwax.com，支持浏览器登录、ticket 导入、智能体对话与额度查询。",
       "summary": "女娲 Nuwax（nuwax.com）的 magpie 渠道插件。纯 HTTP 接入，不启动桌面端进程；浏览器登录或 ticket 导入，支持智能体对话与额度查询。",
-      "version": "0.1.4",
-      "npmName": "@johorion/magpie-nuwax",
+      "version": null,
+      "npmName": null,
       "providers": [
         "nuwax"
       ],
@@ -1491,7 +1491,7 @@
       ],
       "updatedAt": "2026-12-20T06:42:41Z",
       "npmVersion": null,
-      "icon": "data/icons/github-Johorion-magpie-nuwax-3020ef91.png",
+      "icon": "data/icons/github-Johorion-magpie-nuwax-1745c990.png",
       "install": "magpie plugin add github:Johorion/magpie-nuwax"
     },
     {
